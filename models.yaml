@@ -1,30 +1,11 @@
-generated_at: '2026-12-06T21:41:18Z'
+generated_at: '2026-12-08T03:25:38Z'
 lanes:
   groq:
     catalog_count: 11
     catalog_error: null
     models:
-    - id: openai/gpt-oss-120b
-      last_verified: '2026-12-06'
-      deprecation: null
-      capabilities:
-        context_window: 131072
-        max_output_tokens: 65536
-        tool_call: true
-        reasoning: true
-        modalities:
-          input:
-          - text
-          output:
-          - text
-        open_weights: true
-        source: models.dev
-      status: active
-      consecutive_failures: 0
-      latency_ms: 313
-      probe: HTTP 200
     - id: openai/gpt-oss-20b
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
         context_window: 131072
@@ -40,10 +21,10 @@ lanes:
         source: models.dev
       status: active
       consecutive_failures: 0
-      latency_ms: 155
+      latency_ms: 144
       probe: HTTP 200
-    - id: canopylabs/orpheus-arabic-saudi
-      last_verified: '2026-12-06'
+    - id: canopylabs/orpheus-v1-english
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
         context_window: 4000
@@ -60,12 +41,12 @@ lanes:
       status: not-chat
       consecutive_failures: 0
       probe: HTTP 400 (not a chat model)
-    - id: meta-llama/llama-prompt-guard-2-22m
-      last_verified: '2026-12-06'
+    - id: allam-2-7b
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
-        context_window: 512
-        max_output_tokens: 512
+        context_window: 4096
+        max_output_tokens: 4096
         tool_call: false
         reasoning: false
         modalities:
@@ -75,29 +56,12 @@ lanes:
           - text
         open_weights: true
         source: models.dev
-      status: not-chat
+      status: active
       consecutive_failures: 0
-      probe: skipped (non-chat model id)
-    - id: meta-llama/llama-prompt-guard-2-86m
-      last_verified: '2026-12-06'
-      deprecation: null
-      capabilities:
-        context_window: 512
-        max_output_tokens: 512
-        tool_call: false
-        reasoning: false
-        modalities:
-          input:
-          - text
-          output:
-          - text
-        open_weights: true
-        source: models.dev
-      status: not-chat
-      consecutive_failures: 0
-      probe: skipped (non-chat model id)
-    - id: whisper-large-v3-turbo
-      last_verified: '2026-12-06'
+      latency_ms: 255
+      probe: HTTP 200
+    - id: whisper-large-v3
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
         context_window: 448
@@ -115,7 +79,7 @@ lanes:
       consecutive_failures: 0
       probe: skipped (non-chat model id)
     - id: openai/gpt-oss-safeguard-20b
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
         context_window: 131072
@@ -132,8 +96,63 @@ lanes:
       status: not-chat
       consecutive_failures: 0
       probe: skipped (non-chat model id)
-    - id: canopylabs/orpheus-v1-english
-      last_verified: '2026-12-06'
+    - id: whisper-large-v3-turbo
+      last_verified: '2026-12-08'
+      deprecation: null
+      capabilities:
+        context_window: 448
+        max_output_tokens: 448
+        tool_call: false
+        reasoning: false
+        modalities:
+          input:
+          - audio
+          output:
+          - text
+        open_weights: true
+        source: models.dev
+      status: not-chat
+      consecutive_failures: 0
+      probe: skipped (non-chat model id)
+    - id: openai/gpt-oss-120b
+      last_verified: '2026-12-08'
+      deprecation: null
+      capabilities:
+        context_window: 131072
+        max_output_tokens: 65536
+        tool_call: true
+        reasoning: true
+        modalities:
+          input:
+          - text
+          output:
+          - text
+        open_weights: true
+        source: models.dev
+      status: active
+      consecutive_failures: 0
+      latency_ms: 142
+      probe: HTTP 200
+    - id: meta-llama/llama-prompt-guard-2-86m
+      last_verified: '2026-12-08'
+      deprecation: null
+      capabilities:
+        context_window: 512
+        max_output_tokens: 512
+        tool_call: false
+        reasoning: false
+        modalities:
+          input:
+          - text
+          output:
+          - text
+        open_weights: true
+        source: models.dev
+      status: not-chat
+      consecutive_failures: 0
+      probe: skipped (non-chat model id)
+    - id: canopylabs/orpheus-arabic-saudi
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
         context_window: 4000
@@ -151,7 +170,7 @@ lanes:
       consecutive_failures: 0
       probe: HTTP 400 (not a chat model)
     - id: qwen/qwen3.8-27b
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
         context_window: 131072
@@ -168,19 +187,19 @@ lanes:
         source: models.dev
       status: active
       consecutive_failures: 0
-      latency_ms: 193
+      latency_ms: 97
       probe: HTTP 200
-    - id: whisper-large-v3
-      last_verified: '2026-12-06'
+    - id: meta-llama/llama-prompt-guard-2-22m
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
-        context_window: 448
-        max_output_tokens: 448
+        context_window: 512
+        max_output_tokens: 512
         tool_call: false
         reasoning: false
         modalities:
           input:
-          - audio
+          - text
           output:
           - text
         open_weights: true
@@ -188,41 +207,22 @@ lanes:
       status: not-chat
       consecutive_failures: 0
       probe: skipped (non-chat model id)
-    - id: allam-2-7b
-      last_verified: '2026-12-06'
-      deprecation: null
-      capabilities:
-        context_window: 4096
-        max_output_tokens: 4096
-        tool_call: false
-        reasoning: false
-        modalities:
-          input:
-          - text
-          output:
-          - text
-        open_weights: true
-        source: models.dev
-      status: active
-      consecutive_failures: 0
-      latency_ms: 281
-      probe: HTTP 200
     quota:
       source: response-headers
-      checked_at: '2026-12-06T21:41:18Z'
+      checked_at: '2026-12-08T03:25:38Z'
       headers:
-        x-ratelimit-limit-requests: '7000'
-        x-ratelimit-limit-tokens: '6000'
-        x-ratelimit-remaining-requests: '6999'
-        x-ratelimit-remaining-tokens: '5987'
-        x-ratelimit-reset-requests: 12.342s
-        x-ratelimit-reset-tokens: 130ms
+        x-ratelimit-limit-requests: '1000'
+        x-ratelimit-limit-tokens: '8000'
+        x-ratelimit-remaining-requests: '999'
+        x-ratelimit-remaining-tokens: '7982'
+        x-ratelimit-reset-requests: 1m26.4s
+        x-ratelimit-reset-tokens: 134ms
   nvidia:
     catalog_count: 32
     catalog_error: null
     models:
     - id: bigcode/starcoder2-15b
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: dead
@@ -230,14 +230,14 @@ lanes:
       latency_ms: null
       probe: HTTP 404
     - id: fastino/gliner2-pii
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: not-chat
       consecutive_failures: 0
       probe: HTTP 422 (not a chat model)
     - id: google/gemma-3-12b-it
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: dead
@@ -245,7 +245,7 @@ lanes:
       latency_ms: null
       probe: HTTP 404
     - id: google/gemma-3-4b-it
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: dead
@@ -253,7 +253,7 @@ lanes:
       latency_ms: null
       probe: HTTP 404
     - id: minimaxai/minimax-m3.1-flash
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
         context_window: 262144
@@ -269,12 +269,12 @@ lanes:
           - text
         open_weights: true
         source: models.dev
-      status: dead
-      consecutive_failures: 1
-      latency_ms: null
-      probe: HTTP -1
+      status: active
+      consecutive_failures: 0
+      latency_ms: 1492
+      probe: HTTP 200
     - id: mistralai/mistral-large-4-1t-a52b
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
         context_window: 262144
@@ -289,12 +289,12 @@ lanes:
           - text
         open_weights: true
         source: models.dev
-      status: dead
-      consecutive_failures: 1
-      latency_ms: null
-      probe: HTTP -1
+      status: active
+      consecutive_failures: 0
+      latency_ms: 240
+      probe: HTTP 200
     - id: moonshotai/kimi-k3.1-pro
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
         context_window: 1048576
@@ -310,12 +310,12 @@ lanes:
           - text
         open_weights: true
         source: models.dev
-      status: dead
-      consecutive_failures: 1
-      latency_ms: null
-      probe: HTTP 503
+      status: active
+      consecutive_failures: 0
+      latency_ms: 19825
+      probe: HTTP 200
     - id: nvidia/ai-synthetic-video-detector
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: dead
@@ -323,7 +323,7 @@ lanes:
       latency_ms: null
       probe: HTTP 500
     - id: nvidia/cosmos-reason2-8b
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: dead
@@ -331,14 +331,14 @@ lanes:
       latency_ms: null
       probe: HTTP 404
     - id: nvidia/embed-qa-4
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: not-chat
       consecutive_failures: 0
       probe: skipped (non-chat model id)
     - id: nvidia/ising-calibration-1.5-31b
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
         context_window: 262144
@@ -355,17 +355,17 @@ lanes:
         source: models.dev
       status: active
       consecutive_failures: 0
-      latency_ms: 2222
+      latency_ms: 202
       probe: HTTP 200
     - id: nvidia/llama-3.1-nemoguard-8b-topic-control
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: not-chat
       consecutive_failures: 0
       probe: skipped (non-chat model id)
     - id: nvidia/llama-3.1-nemotron-safety-guard-8b-v3
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
         context_window: 128000
@@ -383,21 +383,21 @@ lanes:
       consecutive_failures: 0
       probe: skipped (non-chat model id)
     - id: nvidia/llama-3.2-nemoretriever-1b-vlm-embed-v1
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: not-chat
       consecutive_failures: 0
       probe: skipped (non-chat model id)
     - id: nvidia/llama-3.2-nv-embedqa-1b-v1
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: not-chat
       consecutive_failures: 0
       probe: skipped (non-chat model id)
     - id: nvidia/nemotron-3-nano-omni-30b-a3b-reasoning
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
         context_window: 256000
@@ -416,10 +416,10 @@ lanes:
         source: models.dev
       status: active
       consecutive_failures: 0
-      latency_ms: 170
+      latency_ms: 19939
       probe: HTTP 200
     - id: nvidia/nemotron-3-ultra-550b-a55b
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
         context_window: 1000000
@@ -435,10 +435,10 @@ lanes:
         source: models.dev
       status: active
       consecutive_failures: 0
-      latency_ms: 549
+      latency_ms: 1521
       probe: HTTP 200
     - id: nvidia/nemotron-3.5-bolt-e4b
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
         context_window: 65536
@@ -454,10 +454,10 @@ lanes:
         source: models.dev
       status: active
       consecutive_failures: 0
-      latency_ms: 270
+      latency_ms: 298
       probe: HTTP 200
     - id: nvidia/nemotron-3.5-content-safety
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
         context_window: 128000
@@ -476,21 +476,21 @@ lanes:
       consecutive_failures: 0
       probe: skipped (non-chat model id)
     - id: nvidia/nemotron-3.5-embed-1b
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: not-chat
       consecutive_failures: 0
       probe: skipped (non-chat model id)
     - id: nvidia/nemotron-3.5-embed-8b
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: not-chat
       consecutive_failures: 0
       probe: skipped (non-chat model id)
     - id: nvidia/nemotron-3.5-lightning-30b-a3b
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
         context_window: 262144
@@ -506,10 +506,10 @@ lanes:
         source: models.dev
       status: active
       consecutive_failures: 0
-      latency_ms: 189
+      latency_ms: 159
       probe: HTTP 200
     - id: nvidia/nemotron-3.5-super-vl-120b-a12b
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
         context_window: 1048576
@@ -527,17 +527,17 @@ lanes:
         source: models.dev
       status: active
       consecutive_failures: 0
-      latency_ms: 314
+      latency_ms: 269
       probe: HTTP 200
     - id: nvidia/nv-embedqa-mistral-7b-v2
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: not-chat
       consecutive_failures: 0
       probe: skipped (non-chat model id)
     - id: nvidia/nvclip
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: dead
@@ -545,7 +545,7 @@ lanes:
       latency_ms: null
       probe: HTTP 404
     - id: nvidia/riva-translate-4b-instruct-v2
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
         context_window: 8192
@@ -561,10 +561,10 @@ lanes:
         source: models.dev
       status: active
       consecutive_failures: 0
-      latency_ms: 18913
+      latency_ms: 6374
       probe: HTTP 200
     - id: perplexity-ai/pplx-decider-v1.3
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: dead
@@ -572,7 +572,7 @@ lanes:
       latency_ms: null
       probe: HTTP 404
     - id: poolside/laguna-xs-2.1
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
         context_window: 262144
@@ -588,17 +588,17 @@ lanes:
         source: models.dev
       status: active
       consecutive_failures: 0
-      latency_ms: 149
+      latency_ms: 108
       probe: HTTP 200
     - id: snowflake/arctic-embed-l
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: not-chat
       consecutive_failures: 0
       probe: skipped (non-chat model id)
     - id: stepfun-ai/step-5-preview
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
         context_window: 1048576
@@ -615,10 +615,10 @@ lanes:
         source: models.dev
       status: active
       consecutive_failures: 0
-      latency_ms: 911
+      latency_ms: 1275
       probe: HTTP 200
     - id: thinkingmachines/inkling-2-small
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
         context_window: 1048576
@@ -635,10 +635,10 @@ lanes:
         source: models.dev
       status: active
       consecutive_failures: 0
-      latency_ms: 452
+      latency_ms: 390
       probe: HTTP 200
     - id: z-ai/glm-5.3-flash
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
         context_window: 1000000
@@ -659,14 +659,14 @@ lanes:
       probe: HTTP -1
     quota:
       source: none
-      checked_at: '2026-12-06T21:41:18Z'
+      checked_at: '2026-12-08T03:25:38Z'
       note: no quota API; dashboard only
   mistral:
     catalog_count: 51
     catalog_error: null
     models:
     - id: codestral-2508
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
         context_window: 256000
@@ -683,10 +683,10 @@ lanes:
         source: models.dev
       status: active
       consecutive_failures: 0
-      latency_ms: 1755
+      latency_ms: 2153
       probe: HTTP 200
     - id: codestral-latest
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
         context_window: 256000
@@ -703,24 +703,24 @@ lanes:
         source: models.dev
       status: active
       consecutive_failures: 0
-      latency_ms: 286
+      latency_ms: 290
       probe: HTTP 200
     - id: mistral-code-latest
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: rate-limited
       consecutive_failures: 0
       probe: HTTP 429
     - id: mistral-code-fim-latest
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: rate-limited
       consecutive_failures: 0
       probe: HTTP 429
     - id: ministral-14b-2512
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
         context_window: 262144
@@ -738,10 +738,10 @@ lanes:
         source: models.dev
       status: active
       consecutive_failures: 0
-      latency_ms: 323
+      latency_ms: 520
       probe: HTTP 200
     - id: ministral-14b-latest
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
         context_window: 262144
@@ -759,10 +759,10 @@ lanes:
         source: models.dev
       status: active
       consecutive_failures: 0
-      latency_ms: 377
+      latency_ms: 311
       probe: HTTP 200
     - id: ministral-3b-2512
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
         context_window: 131072
@@ -780,10 +780,10 @@ lanes:
         source: models.dev
       status: active
       consecutive_failures: 0
-      latency_ms: 307
+      latency_ms: 276
       probe: HTTP 200
     - id: ministral-3b-latest
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
         context_window: 131072
@@ -801,10 +801,10 @@ lanes:
         source: models.dev
       status: active
       consecutive_failures: 0
-      latency_ms: 491
+      latency_ms: 304
       probe: HTTP 200
     - id: ministral-8b-2512
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
         context_window: 262144
@@ -822,10 +822,10 @@ lanes:
         source: models.dev
       status: active
       consecutive_failures: 0
-      latency_ms: 333
+      latency_ms: 263
       probe: HTTP 200
     - id: ministral-8b-latest
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
         context_window: 262144
@@ -843,10 +843,10 @@ lanes:
         source: models.dev
       status: active
       consecutive_failures: 0
-      latency_ms: 330
+      latency_ms: 267
       probe: HTTP 200
     - id: mistral-medium-latest
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation:
         status: deprecated
         retires_on: '2027-04-30'
@@ -870,7 +870,7 @@ lanes:
       consecutive_failures: 0
       probe: HTTP 429
     - id: mistral-medium
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation:
         status: deprecated
         retires_on: '2026-08-31'
@@ -894,28 +894,28 @@ lanes:
       consecutive_failures: 0
       probe: HTTP 429
     - id: mistral-medium-3-5
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: rate-limited
       consecutive_failures: 0
       probe: HTTP 429
     - id: mistral-medium-3.5
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: rate-limited
       consecutive_failures: 0
       probe: HTTP 429
     - id: mistral-medium-3
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: rate-limited
       consecutive_failures: 0
       probe: HTTP 429
     - id: mistral-medium-2604
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
         context_window: 262144
@@ -929,21 +929,21 @@ lanes:
       consecutive_failures: 0
       probe: HTTP 429
     - id: mistral-vibe-cli-latest
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: rate-limited
       consecutive_failures: 0
       probe: HTTP 429
     - id: mistral-vibe-cli-with-tools
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: rate-limited
       consecutive_failures: 0
       probe: HTTP 429
     - id: magistral-medium-latest
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
         context_window: 262144
@@ -963,7 +963,7 @@ lanes:
       consecutive_failures: 0
       probe: HTTP 429
     - id: mistral-small-2603
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
         context_window: 262144
@@ -983,7 +983,7 @@ lanes:
       consecutive_failures: 0
       probe: HTTP 429
     - id: mistral-small-latest
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
         context_window: 262144
@@ -1003,21 +1003,21 @@ lanes:
       consecutive_failures: 0
       probe: HTTP 429
     - id: mistral-vibe-cli-fast
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: rate-limited
       consecutive_failures: 0
       probe: HTTP 429
     - id: magistral-small-latest
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: rate-limited
       consecutive_failures: 0
       probe: HTTP 429
     - id: voxtral-small-2507
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
         context_window: 32768
@@ -1035,10 +1035,10 @@ lanes:
         source: models.dev
       status: active
       consecutive_failures: 0
-      latency_ms: 835
+      latency_ms: 313
       probe: HTTP 200
     - id: voxtral-small-latest
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
         context_window: 32768
@@ -1056,10 +1056,10 @@ lanes:
         source: models.dev
       status: active
       consecutive_failures: 0
-      latency_ms: 359
+      latency_ms: 302
       probe: HTTP 200
     - id: codestral-embed
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
         context_window: 8192
@@ -1071,7 +1071,7 @@ lanes:
       consecutive_failures: 0
       probe: skipped (non-chat model id)
     - id: codestral-embed-2505
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
         context_window: 8192
@@ -1083,7 +1083,7 @@ lanes:
       consecutive_failures: 0
       probe: skipped (non-chat model id)
     - id: mistral-embed-2312
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
         context_window: 8000
@@ -1101,7 +1101,7 @@ lanes:
       consecutive_failures: 0
       probe: skipped (non-chat model id)
     - id: mistral-embed
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
         context_window: 8000
@@ -1115,63 +1115,63 @@ lanes:
       consecutive_failures: 0
       probe: skipped (non-chat model id)
     - id: mistral-moderation-2603
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: not-chat
       consecutive_failures: 0
       probe: skipped (non-chat model id)
     - id: mistral-ocr-2512
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: not-chat
       consecutive_failures: 0
       probe: HTTP 400 (not a chat model)
     - id: mistral-ocr-3-0
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: not-chat
       consecutive_failures: 0
       probe: HTTP 400 (not a chat model)
     - id: mistral-ocr-3
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: not-chat
       consecutive_failures: 0
       probe: HTTP 400 (not a chat model)
     - id: mistral-ocr-latest
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: not-chat
       consecutive_failures: 0
       probe: HTTP 400 (not a chat model)
     - id: mistral-ocr-4
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: not-chat
       consecutive_failures: 0
       probe: HTTP 400 (not a chat model)
     - id: mistral-ocr-4-1
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: not-chat
       consecutive_failures: 0
       probe: HTTP 400 (not a chat model)
     - id: voxtral-mini-2602
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: not-chat
       consecutive_failures: 0
       probe: HTTP 400 (not a chat model)
     - id: voxtral-mini-latest
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
         context_window: 0
@@ -1189,77 +1189,77 @@ lanes:
       consecutive_failures: 0
       probe: HTTP 400 (not a chat model)
     - id: voxtral-mini-transcribe-3
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: not-chat
       consecutive_failures: 0
       probe: skipped (non-chat model id)
     - id: voxtral-mini-transcribe-3-0
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: not-chat
       consecutive_failures: 0
       probe: skipped (non-chat model id)
     - id: voxtral-mini-transcribe-realtime-2602
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: not-chat
       consecutive_failures: 0
       probe: skipped (non-chat model id)
     - id: voxtral-mini-realtime-2602
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: not-chat
       consecutive_failures: 0
       probe: HTTP 400 (not a chat model)
     - id: voxtral-mini-realtime-latest
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: not-chat
       consecutive_failures: 0
       probe: HTTP 400 (not a chat model)
     - id: voxtral-mini-transcribe-realtime-3
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: not-chat
       consecutive_failures: 0
       probe: skipped (non-chat model id)
     - id: voxtral-mini-transcribe-realtime-3-0
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: not-chat
       consecutive_failures: 0
       probe: skipped (non-chat model id)
     - id: voxtral-small-transcribe-3
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: not-chat
       consecutive_failures: 0
       probe: skipped (non-chat model id)
     - id: voxtral-small-transcribe-3-0
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: not-chat
       consecutive_failures: 0
       probe: skipped (non-chat model id)
     - id: voxtral-mini-tts-2603
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: not-chat
       consecutive_failures: 0
       probe: skipped (non-chat model id)
     - id: voxtral-mini-tts-latest
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
         context_window: 0
@@ -1277,14 +1277,14 @@ lanes:
       consecutive_failures: 0
       probe: skipped (non-chat model id)
     - id: voxtral-mini-tts-3-0
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: not-chat
       consecutive_failures: 0
       probe: skipped (non-chat model id)
     - id: voxtral-mini-tts-3
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: not-chat
@@ -1292,7 +1292,7 @@ lanes:
       probe: skipped (non-chat model id)
     quota:
       source: response-headers
-      checked_at: '2026-12-06T21:41:18Z'
+      checked_at: '2026-12-08T03:25:38Z'
       headers:
         x-ratelimit-limit-tokens-minute: '50000'
         x-ratelimit-remaining-tokens-minute: '49982'
@@ -1304,7 +1304,7 @@ lanes:
     catalog_error: null
     models:
     - id: glm-4.7-flash
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
         context_window: 202752
@@ -1318,12 +1318,11 @@ lanes:
           - text
         open_weights: true
         source: models.dev
-      status: active
+      status: rate-limited
       consecutive_failures: 0
-      latency_ms: 942
-      probe: HTTP 200
+      probe: HTTP 429
     - id: glm-4.5-flash
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
         context_window: 131072
@@ -1339,10 +1338,10 @@ lanes:
         source: models.dev
       status: active
       consecutive_failures: 0
-      latency_ms: 20218
+      latency_ms: 734
       probe: HTTP 200
     - id: glm-4.6v-flash
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
         context_window: 131072
@@ -1358,33 +1357,43 @@ lanes:
           - text
         open_weights: true
         source: models.dev
-      status: active
+      status: rate-limited
       consecutive_failures: 0
-      latency_ms: 676
-      probe: HTTP 200
+      probe: HTTP 429
     quota:
       source: none
-      checked_at: '2026-12-06T21:41:18Z'
+      checked_at: '2026-12-08T03:25:38Z'
       note: no quota API; console only
   ollama:
     catalog_count: 27
     catalog_error: null
     models:
-    - id: kimi-k2.7-code
-      last_verified: '2026-12-06'
+    - id: gemma4:31b
+      last_verified: '2026-12-08'
       deprecation: null
-      capabilities:
-        context_window: 262144
-        max_output_tokens: null
-        knowledge_cutoff: null
-        open_weights: true
-        source: aimodelwatch
+      capabilities: null
+      status: dead
+      consecutive_failures: 1
+      latency_ms: null
+      probe: HTTP 402
+    - id: mimo-v2.6-pro
+      last_verified: '2026-12-08'
+      deprecation: null
+      capabilities: null
+      status: dead
+      consecutive_failures: 1
+      latency_ms: null
+      probe: HTTP 402
+    - id: glm-5.2
+      last_verified: '2026-12-08'
+      deprecation: null
+      capabilities: null
       status: dead
       consecutive_failures: 1
       latency_ms: null
       probe: HTTP 402
     - id: kimi-k3
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
         context_window: 1048576
@@ -1396,32 +1405,37 @@ lanes:
       consecutive_failures: 1
       latency_ms: null
       probe: HTTP 402
-    - id: muse-spark-open
-      last_verified: '2026-12-06'
+    - id: kimi-k3.1-pro
+      last_verified: '2026-12-08'
+      deprecation: null
+      capabilities:
+        context_window: 1048576
+        max_output_tokens: null
+        knowledge_cutoff: null
+        open_weights: false
+        source: aimodelwatch
+      status: dead
+      consecutive_failures: 1
+      latency_ms: null
+      probe: HTTP 402
+    - id: nemotron-3-ultra
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: dead
       consecutive_failures: 1
       latency_ms: null
       probe: HTTP 402
-    - id: mimo-v2.6-pro
-      last_verified: '2026-12-06'
+    - id: minimax-m3
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: dead
       consecutive_failures: 1
       latency_ms: null
       probe: HTTP 402
-    - id: glm-5.3
-      last_verified: '2026-12-06'
-      deprecation: null
-      capabilities: null
-      status: dead
-      consecutive_failures: 1
-      latency_ms: null
-      probe: HTTP 402
-    - id: glm-5.3-flash
-      last_verified: '2026-12-06'
+    - id: minimax-m3.1-flash
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: dead
@@ -1429,7 +1443,7 @@ lanes:
       latency_ms: null
       probe: HTTP 402
     - id: kimi-k2.6
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
         context_window: 262144
@@ -1441,8 +1455,53 @@ lanes:
       consecutive_failures: 1
       latency_ms: null
       probe: HTTP 402
+    - id: gpt-oss:120b
+      last_verified: '2026-12-08'
+      deprecation: null
+      capabilities: null
+      status: dead
+      consecutive_failures: 1
+      latency_ms: null
+      probe: HTTP 402
+    - id: mistral-large-4
+      last_verified: '2026-12-08'
+      deprecation: null
+      capabilities:
+        context_window: 1000000
+        max_output_tokens: null
+        knowledge_cutoff: null
+        open_weights: true
+        source: aimodelwatch
+      status: dead
+      consecutive_failures: 1
+      latency_ms: null
+      probe: HTTP 402
+    - id: deepseek-v4.1-flash:1017
+      last_verified: '2026-12-08'
+      deprecation: null
+      capabilities: null
+      status: dead
+      consecutive_failures: 1
+      latency_ms: null
+      probe: HTTP 402
+    - id: glm-5.3-flash
+      last_verified: '2026-12-08'
+      deprecation: null
+      capabilities: null
+      status: dead
+      consecutive_failures: 1
+      latency_ms: null
+      probe: HTTP 402
+    - id: glm-5.4
+      last_verified: '2026-12-08'
+      deprecation: null
+      capabilities: null
+      status: dead
+      consecutive_failures: 1
+      latency_ms: null
+      probe: HTTP 402
     - id: deepseek-v4-pro:0813
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
         context_window: 1000000
@@ -1454,100 +1513,8 @@ lanes:
       consecutive_failures: 1
       latency_ms: null
       probe: HTTP 402
-    - id: clef:27b
-      last_verified: '2026-12-06'
-      deprecation: null
-      capabilities: null
-      status: not-chat
-      consecutive_failures: 0
-      probe: HTTP 400 (not a chat model)
-    - id: glm-5.4
-      last_verified: '2026-12-06'
-      deprecation: null
-      capabilities: null
-      status: dead
-      consecutive_failures: 1
-      latency_ms: null
-      probe: HTTP 402
-    - id: hy4
-      last_verified: '2026-12-06'
-      deprecation: null
-      capabilities: null
-      status: dead
-      consecutive_failures: 1
-      latency_ms: null
-      probe: HTTP 402
-    - id: kimi-k3.1-pro
-      last_verified: '2026-12-06'
-      deprecation: null
-      capabilities:
-        context_window: 1048576
-        max_output_tokens: null
-        knowledge_cutoff: null
-        open_weights: false
-        source: aimodelwatch
-      status: dead
-      consecutive_failures: 1
-      latency_ms: null
-      probe: HTTP 402
-    - id: gpt-oss:20b
-      last_verified: '2026-12-06'
-      deprecation: null
-      capabilities: null
-      status: dead
-      consecutive_failures: 1
-      latency_ms: null
-      probe: HTTP 402
-    - id: mimo-v2.6-flash
-      last_verified: '2026-12-06'
-      deprecation: null
-      capabilities: null
-      status: dead
-      consecutive_failures: 1
-      latency_ms: null
-      probe: HTTP 402
-    - id: glm-5.2
-      last_verified: '2026-12-06'
-      deprecation: null
-      capabilities: null
-      status: dead
-      consecutive_failures: 1
-      latency_ms: null
-      probe: HTTP 402
-    - id: nemotron-3-ultra
-      last_verified: '2026-12-06'
-      deprecation: null
-      capabilities: null
-      status: dead
-      consecutive_failures: 1
-      latency_ms: null
-      probe: HTTP 402
-    - id: deepseek-v4.1-flash:1017
-      last_verified: '2026-12-06'
-      deprecation: null
-      capabilities: null
-      status: dead
-      consecutive_failures: 1
-      latency_ms: null
-      probe: HTTP 402
-    - id: gpt-oss:120b
-      last_verified: '2026-12-06'
-      deprecation: null
-      capabilities: null
-      status: dead
-      consecutive_failures: 1
-      latency_ms: null
-      probe: HTTP 402
     - id: beam
-      last_verified: '2026-12-06'
-      deprecation: null
-      capabilities: null
-      status: dead
-      consecutive_failures: 1
-      latency_ms: null
-      probe: HTTP 402
-    - id: inkling-2-small
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: dead
@@ -1555,23 +1522,46 @@ lanes:
       latency_ms: null
       probe: HTTP 402
     - id: ergo
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: dead
       consecutive_failures: 1
       latency_ms: null
       probe: HTTP 402
-    - id: minimax-m3
-      last_verified: '2026-12-06'
+    - id: nemotron-3-super
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: dead
       consecutive_failures: 1
       latency_ms: null
       probe: HTTP 402
-    - id: gemma4:31b
-      last_verified: '2026-12-06'
+    - id: inkling-2-small
+      last_verified: '2026-12-08'
+      deprecation: null
+      capabilities: null
+      status: dead
+      consecutive_failures: 1
+      latency_ms: null
+      probe: HTTP 402
+    - id: glm-5.3
+      last_verified: '2026-12-08'
+      deprecation: null
+      capabilities: null
+      status: dead
+      consecutive_failures: 1
+      latency_ms: null
+      probe: HTTP 402
+    - id: clef:27b
+      last_verified: '2026-12-08'
+      deprecation: null
+      capabilities: null
+      status: not-chat
+      consecutive_failures: 0
+      probe: HTTP 400 (not a chat model)
+    - id: muse-spark-open
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: dead
@@ -1579,26 +1569,42 @@ lanes:
       latency_ms: null
       probe: HTTP 402
     - id: deepseek-v4.1-flash
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: dead
       consecutive_failures: 1
       latency_ms: null
       probe: HTTP 402
-    - id: minimax-m3.1-flash
-      last_verified: '2026-12-06'
+    - id: mimo-v2.6-flash
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: dead
       consecutive_failures: 1
       latency_ms: null
       probe: HTTP 402
-    - id: mistral-large-4
-      last_verified: '2026-12-06'
+    - id: hy4
+      last_verified: '2026-12-08'
+      deprecation: null
+      capabilities: null
+      status: dead
+      consecutive_failures: 1
+      latency_ms: null
+      probe: HTTP 402
+    - id: gpt-oss:20b
+      last_verified: '2026-12-08'
+      deprecation: null
+      capabilities: null
+      status: dead
+      consecutive_failures: 1
+      latency_ms: null
+      probe: HTTP 402
+    - id: kimi-k2.7-code
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
-        context_window: 1000000
+        context_window: 262144
         max_output_tokens: null
         knowledge_cutoff: null
         open_weights: true
@@ -1607,24 +1613,16 @@ lanes:
       consecutive_failures: 1
       latency_ms: null
       probe: HTTP 402
-    - id: nemotron-3-super
-      last_verified: '2026-12-06'
-      deprecation: null
-      capabilities: null
-      status: dead
-      consecutive_failures: 1
-      latency_ms: null
-      probe: HTTP 402
     quota:
       source: none
-      checked_at: '2026-12-06T21:41:18Z'
+      checked_at: '2026-12-08T03:25:38Z'
       note: no quota API; settings page only
   cohere:
     catalog_count: 39
     catalog_error: null
     models:
     - id: command-r7b-12-2024
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation:
         status: deprecated
         retires_on: '2025-09-15'
@@ -1644,26 +1642,26 @@ lanes:
         source: models.dev
       status: deprecated
       consecutive_failures: 0
-      latency_ms: 197
+      latency_ms: 228
       probe: HTTP 200
     quota:
       source: none
-      checked_at: '2026-12-06T21:41:18Z'
+      checked_at: '2026-12-08T03:25:38Z'
       note: no documented quota endpoint
   openrouter:
-    catalog_count: 464
+    catalog_count: 469
     catalog_error: null
     models:
     - id: ~recursive/flint-latest:free
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: active
       consecutive_failures: 0
-      latency_ms: 526
+      latency_ms: 1134
       probe: HTTP 200
     - id: recursive/flint-v1.1:free
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
         context_window: 262144
@@ -1679,10 +1677,10 @@ lanes:
         source: models.dev
       status: active
       consecutive_failures: 0
-      latency_ms: 583
+      latency_ms: 1038
       probe: HTTP 200
     - id: scaledown/toolcall:free
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
         context_window: 1000000
@@ -1699,27 +1697,8 @@ lanes:
       status: not-chat
       consecutive_failures: 0
       probe: HTTP 400 (not a chat model)
-    - id: baidu/ernie-5.5-flash-preview:free
-      last_verified: '2026-12-06'
-      deprecation: null
-      capabilities:
-        context_window: 1024000
-        max_output_tokens: 921600
-        tool_call: true
-        reasoning: true
-        modalities:
-          input:
-          - text
-          output:
-          - text
-        open_weights: true
-        source: models.dev
-      status: active
-      consecutive_failures: 0
-      latency_ms: 1467
-      probe: HTTP 200
     - id: liquid/lfm-3-1.7b:free
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
         context_window: 262144
@@ -1738,7 +1717,7 @@ lanes:
       latency_ms: null
       probe: HTTP 404
     - id: particle-ai/particle-1:free
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
         context_window: 1048576
@@ -1758,7 +1737,7 @@ lanes:
       latency_ms: null
       probe: HTTP 404
     - id: nvidia/nemotron-3.5-super-vl:free
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
         context_window: 1000000
@@ -1779,7 +1758,7 @@ lanes:
       latency_ms: null
       probe: HTTP 404
     - id: nvidia/nemotron-3.5-lightning:free
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
         context_window: 1000000
@@ -1798,7 +1777,7 @@ lanes:
       latency_ms: null
       probe: HTTP 404
     - id: nvidia/nemotron-3-ultra-550b-a55b:free
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
         context_window: 1000000
@@ -1817,7 +1796,7 @@ lanes:
       latency_ms: null
       probe: HTTP 404
     - id: nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
         context_window: 256000
@@ -1839,7 +1818,7 @@ lanes:
       latency_ms: null
       probe: HTTP 404
     - id: google/gemma-4-26b-a4b-it:free
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
         context_window: 262144
@@ -1859,7 +1838,7 @@ lanes:
       consecutive_failures: 0
       probe: HTTP 429
     - id: google/gemma-4-31b-it:free
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities:
         context_window: 262144
@@ -1880,17 +1859,17 @@ lanes:
       probe: HTTP 429
     quota:
       source: key-endpoint
-      checked_at: '2026-12-06T21:41:18Z'
+      checked_at: '2026-12-08T03:25:38Z'
       limit: 100
       limit_remaining: 100
       usage_daily: 0
       is_free_tier: true
   llm7:
-    catalog_count: 92
+    catalog_count: 81
     catalog_error: null
     models:
     - id: DeepSeek-V4-Flash-0731
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation:
         status: retired
         retires_on: '2026-09-10'
@@ -1912,29 +1891,29 @@ lanes:
         feed_accurate: true
         disagreement_days: 0
     - id: GLM-5.3-Flash
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: not-chat
       consecutive_failures: 0
       probe: HTTP 400 (not a chat model)
     - id: codestral-latest
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: not-chat
       consecutive_failures: 0
       probe: HTTP 400 (not a chat model)
     - id: gemma4:31b
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: active
       consecutive_failures: 0
-      latency_ms: 843
+      latency_ms: 595
       probe: HTTP 200
     - id: glm-5.2
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: dead
@@ -1942,22 +1921,22 @@ lanes:
       latency_ms: null
       probe: HTTP 401
     - id: gpt-oss:20b
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: active
       consecutive_failures: 0
-      latency_ms: 575
+      latency_ms: 189
       probe: HTTP 200
     - id: minimax-m2.7
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: not-chat
       consecutive_failures: 0
       probe: HTTP 400 (not a chat model)
     - id: minimax-m3
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: dead
@@ -1965,15 +1944,15 @@ lanes:
       latency_ms: null
       probe: HTTP 402
     - id: mistral-Nemo-Instruct-2407
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: active
       consecutive_failures: 0
-      latency_ms: 173
+      latency_ms: 803
       probe: HTTP 200
     - id: nemotron-3-nano:30b
-      last_verified: '2026-12-06'
+      last_verified: '2026-12-08'
       deprecation: null
       capabilities: null
       status: not-chat
@@ -1981,5 +1960,5 @@ lanes:
       probe: HTTP 400 (not a chat model)
     quota:
       source: none
-      checked_at: '2026-12-06T21:41:18Z'
+      checked_at: '2026-12-08T03:25:38Z'
       note: no quota endpoint; /v1/models shows tiers only (verified 2026-10-09)
