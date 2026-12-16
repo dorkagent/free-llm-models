@@ -1,10 +1,158 @@
 {
-  "generated_at": "2026-12-16T06:55:41Z",
+  "generated_at": "2026-12-16T22:06:44Z",
   "lanes": {
     "groq": {
       "catalog_count": 11,
       "catalog_error": null,
       "models": [
+        {
+          "id": "canopylabs/orpheus-arabic-saudi",
+          "last_verified": "2026-12-16",
+          "deprecation": null,
+          "capabilities": {
+            "context_window": 4000,
+            "max_output_tokens": 50000,
+            "tool_call": false,
+            "reasoning": false,
+            "modalities": {
+              "input": [
+                "text"
+              ],
+              "output": [
+                "audio"
+              ]
+            },
+            "open_weights": false,
+            "source": "models.dev"
+          },
+          "status": "not-chat",
+          "consecutive_failures": 0,
+          "probe": "HTTP 400 (not a chat model)"
+        },
+        {
+          "id": "allam-2-7b",
+          "last_verified": "2026-12-16",
+          "deprecation": null,
+          "capabilities": {
+            "context_window": 4096,
+            "max_output_tokens": 4096,
+            "tool_call": false,
+            "reasoning": false,
+            "modalities": {
+              "input": [
+                "text"
+              ],
+              "output": [
+                "text"
+              ]
+            },
+            "open_weights": true,
+            "source": "models.dev"
+          },
+          "status": "active",
+          "consecutive_failures": 0,
+          "latency_ms": 267,
+          "probe": "HTTP 200"
+        },
+        {
+          "id": "meta-llama/llama-prompt-guard-2-22m",
+          "last_verified": "2026-12-16",
+          "deprecation": null,
+          "capabilities": {
+            "context_window": 512,
+            "max_output_tokens": 512,
+            "tool_call": false,
+            "reasoning": false,
+            "modalities": {
+              "input": [
+                "text"
+              ],
+              "output": [
+                "text"
+              ]
+            },
+            "open_weights": true,
+            "source": "models.dev"
+          },
+          "status": "not-chat",
+          "consecutive_failures": 0,
+          "probe": "skipped (non-chat model id)"
+        },
+        {
+          "id": "openai/gpt-oss-20b",
+          "last_verified": "2026-12-16",
+          "deprecation": null,
+          "capabilities": {
+            "context_window": 131072,
+            "max_output_tokens": 65536,
+            "tool_call": true,
+            "reasoning": true,
+            "modalities": {
+              "input": [
+                "text"
+              ],
+              "output": [
+                "text"
+              ]
+            },
+            "open_weights": true,
+            "source": "models.dev"
+          },
+          "status": "active",
+          "consecutive_failures": 0,
+          "latency_ms": 86,
+          "probe": "HTTP 200"
+        },
+        {
+          "id": "qwen/qwen3.8-27b",
+          "last_verified": "2026-12-16",
+          "deprecation": null,
+          "capabilities": {
+            "context_window": 131072,
+            "max_output_tokens": 16384,
+            "tool_call": true,
+            "reasoning": true,
+            "modalities": {
+              "input": [
+                "text",
+                "image"
+              ],
+              "output": [
+                "text"
+              ]
+            },
+            "open_weights": true,
+            "source": "models.dev"
+          },
+          "status": "active",
+          "consecutive_failures": 0,
+          "latency_ms": 293,
+          "probe": "HTTP 200"
+        },
+        {
+          "id": "meta-llama/llama-prompt-guard-2-86m",
+          "last_verified": "2026-12-16",
+          "deprecation": null,
+          "capabilities": {
+            "context_window": 512,
+            "max_output_tokens": 512,
+            "tool_call": false,
+            "reasoning": false,
+            "modalities": {
+              "input": [
+                "text"
+              ],
+              "output": [
+                "text"
+              ]
+            },
+            "open_weights": true,
+            "source": "models.dev"
+          },
+          "status": "not-chat",
+          "consecutive_failures": 0,
+          "probe": "skipped (non-chat model id)"
+        },
         {
           "id": "openai/gpt-oss-safeguard-20b",
           "last_verified": "2026-12-16",
@@ -17,6 +165,55 @@
             "modalities": {
               "input": [
                 "text"
+              ],
+              "output": [
+                "text"
+              ]
+            },
+            "open_weights": true,
+            "source": "models.dev"
+          },
+          "status": "not-chat",
+          "consecutive_failures": 0,
+          "probe": "skipped (non-chat model id)"
+        },
+        {
+          "id": "openai/gpt-oss-120b",
+          "last_verified": "2026-12-16",
+          "deprecation": null,
+          "capabilities": {
+            "context_window": 131072,
+            "max_output_tokens": 65536,
+            "tool_call": true,
+            "reasoning": true,
+            "modalities": {
+              "input": [
+                "text"
+              ],
+              "output": [
+                "text"
+              ]
+            },
+            "open_weights": true,
+            "source": "models.dev"
+          },
+          "status": "active",
+          "consecutive_failures": 0,
+          "latency_ms": 162,
+          "probe": "HTTP 200"
+        },
+        {
+          "id": "whisper-large-v3",
+          "last_verified": "2026-12-16",
+          "deprecation": null,
+          "capabilities": {
+            "context_window": 448,
+            "max_output_tokens": 448,
+            "tool_call": false,
+            "reasoning": false,
+            "modalities": {
+              "input": [
+                "audio"
               ],
               "output": [
                 "text"
@@ -54,154 +251,6 @@
           "probe": "HTTP 400 (not a chat model)"
         },
         {
-          "id": "canopylabs/orpheus-arabic-saudi",
-          "last_verified": "2026-12-16",
-          "deprecation": null,
-          "capabilities": {
-            "context_window": 4000,
-            "max_output_tokens": 50000,
-            "tool_call": false,
-            "reasoning": false,
-            "modalities": {
-              "input": [
-                "text"
-              ],
-              "output": [
-                "audio"
-              ]
-            },
-            "open_weights": false,
-            "source": "models.dev"
-          },
-          "status": "not-chat",
-          "consecutive_failures": 0,
-          "probe": "HTTP 400 (not a chat model)"
-        },
-        {
-          "id": "qwen/qwen3.8-27b",
-          "last_verified": "2026-12-16",
-          "deprecation": null,
-          "capabilities": {
-            "context_window": 131072,
-            "max_output_tokens": 16384,
-            "tool_call": true,
-            "reasoning": true,
-            "modalities": {
-              "input": [
-                "text",
-                "image"
-              ],
-              "output": [
-                "text"
-              ]
-            },
-            "open_weights": true,
-            "source": "models.dev"
-          },
-          "status": "active",
-          "consecutive_failures": 0,
-          "latency_ms": 94,
-          "probe": "HTTP 200"
-        },
-        {
-          "id": "openai/gpt-oss-20b",
-          "last_verified": "2026-12-16",
-          "deprecation": null,
-          "capabilities": {
-            "context_window": 131072,
-            "max_output_tokens": 65536,
-            "tool_call": true,
-            "reasoning": true,
-            "modalities": {
-              "input": [
-                "text"
-              ],
-              "output": [
-                "text"
-              ]
-            },
-            "open_weights": true,
-            "source": "models.dev"
-          },
-          "status": "active",
-          "consecutive_failures": 0,
-          "latency_ms": 280,
-          "probe": "HTTP 200"
-        },
-        {
-          "id": "openai/gpt-oss-120b",
-          "last_verified": "2026-12-16",
-          "deprecation": null,
-          "capabilities": {
-            "context_window": 131072,
-            "max_output_tokens": 65536,
-            "tool_call": true,
-            "reasoning": true,
-            "modalities": {
-              "input": [
-                "text"
-              ],
-              "output": [
-                "text"
-              ]
-            },
-            "open_weights": true,
-            "source": "models.dev"
-          },
-          "status": "active",
-          "consecutive_failures": 0,
-          "latency_ms": 238,
-          "probe": "HTTP 200"
-        },
-        {
-          "id": "meta-llama/llama-prompt-guard-2-86m",
-          "last_verified": "2026-12-16",
-          "deprecation": null,
-          "capabilities": {
-            "context_window": 512,
-            "max_output_tokens": 512,
-            "tool_call": false,
-            "reasoning": false,
-            "modalities": {
-              "input": [
-                "text"
-              ],
-              "output": [
-                "text"
-              ]
-            },
-            "open_weights": true,
-            "source": "models.dev"
-          },
-          "status": "not-chat",
-          "consecutive_failures": 0,
-          "probe": "skipped (non-chat model id)"
-        },
-        {
-          "id": "whisper-large-v3",
-          "last_verified": "2026-12-16",
-          "deprecation": null,
-          "capabilities": {
-            "context_window": 448,
-            "max_output_tokens": 448,
-            "tool_call": false,
-            "reasoning": false,
-            "modalities": {
-              "input": [
-                "audio"
-              ],
-              "output": [
-                "text"
-              ]
-            },
-            "open_weights": true,
-            "source": "models.dev"
-          },
-          "status": "not-chat",
-          "consecutive_failures": 0,
-          "probe": "skipped (non-chat model id)"
-        },
-        {
           "id": "whisper-large-v3-turbo",
           "last_verified": "2026-12-16",
           "deprecation": null,
@@ -224,67 +273,18 @@
           "status": "not-chat",
           "consecutive_failures": 0,
           "probe": "skipped (non-chat model id)"
-        },
-        {
-          "id": "allam-2-7b",
-          "last_verified": "2026-12-16",
-          "deprecation": null,
-          "capabilities": {
-            "context_window": 4096,
-            "max_output_tokens": 4096,
-            "tool_call": false,
-            "reasoning": false,
-            "modalities": {
-              "input": [
-                "text"
-              ],
-              "output": [
-                "text"
-              ]
-            },
-            "open_weights": true,
-            "source": "models.dev"
-          },
-          "status": "active",
-          "consecutive_failures": 0,
-          "latency_ms": 276,
-          "probe": "HTTP 200"
-        },
-        {
-          "id": "meta-llama/llama-prompt-guard-2-22m",
-          "last_verified": "2026-12-16",
-          "deprecation": null,
-          "capabilities": {
-            "context_window": 512,
-            "max_output_tokens": 512,
-            "tool_call": false,
-            "reasoning": false,
-            "modalities": {
-              "input": [
-                "text"
-              ],
-              "output": [
-                "text"
-              ]
-            },
-            "open_weights": true,
-            "source": "models.dev"
-          },
-          "status": "not-chat",
-          "consecutive_failures": 0,
-          "probe": "skipped (non-chat model id)"
         }
       ],
       "quota": {
         "source": "response-headers",
-        "checked_at": "2026-12-16T06:55:41Z",
+        "checked_at": "2026-12-16T22:06:44Z",
         "headers": {
           "x-ratelimit-limit-requests": "100",
-          "x-ratelimit-limit-tokens": "6000",
+          "x-ratelimit-limit-tokens": "8000",
           "x-ratelimit-remaining-requests": "99",
-          "x-ratelimit-remaining-tokens": "5987",
+          "x-ratelimit-remaining-tokens": "7923",
           "x-ratelimit-reset-requests": "14m24s",
-          "x-ratelimit-reset-tokens": "130ms"
+          "x-ratelimit-reset-tokens": "577ms"
         }
       }
     },
@@ -353,10 +353,10 @@
             "open_weights": true,
             "source": "models.dev"
           },
-          "status": "active",
-          "consecutive_failures": 0,
-          "latency_ms": 1042,
-          "probe": "HTTP 200"
+          "status": "dead",
+          "consecutive_failures": 1,
+          "latency_ms": null,
+          "probe": "HTTP -1"
         },
         {
           "id": "moonshotai/kimi-k3.1-pro",
@@ -515,7 +515,7 @@
           },
           "status": "active",
           "consecutive_failures": 0,
-          "latency_ms": 278,
+          "latency_ms": 323,
           "probe": "HTTP 200"
         },
         {
@@ -540,7 +540,7 @@
           },
           "status": "active",
           "consecutive_failures": 0,
-          "latency_ms": 726,
+          "latency_ms": 401,
           "probe": "HTTP 200"
         },
         {
@@ -563,9 +563,10 @@
             "open_weights": true,
             "source": "models.dev"
           },
-          "status": "not-chat",
+          "status": "active",
           "consecutive_failures": 0,
-          "probe": "HTTP 400 (not a chat model)"
+          "latency_ms": 254,
+          "probe": "HTTP 200"
         },
         {
           "id": "nvidia/nemotron-3.5-decision-8b",
@@ -617,7 +618,7 @@
           },
           "status": "active",
           "consecutive_failures": 0,
-          "latency_ms": 260,
+          "latency_ms": 161,
           "probe": "HTTP 200"
         },
         {
@@ -644,7 +645,7 @@
           },
           "status": "active",
           "consecutive_failures": 0,
-          "latency_ms": 294,
+          "latency_ms": 374,
           "probe": "HTTP 200"
         },
         {
@@ -688,7 +689,7 @@
           },
           "status": "active",
           "consecutive_failures": 0,
-          "latency_ms": 281,
+          "latency_ms": 897,
           "probe": "HTTP 200"
         },
         {
@@ -723,7 +724,7 @@
           },
           "status": "active",
           "consecutive_failures": 0,
-          "latency_ms": 2082,
+          "latency_ms": 107,
           "probe": "HTTP 200"
         },
         {
@@ -749,7 +750,7 @@
           },
           "status": "active",
           "consecutive_failures": 0,
-          "latency_ms": 281,
+          "latency_ms": 312,
           "probe": "HTTP 200"
         },
         {
@@ -782,10 +783,10 @@
             "open_weights": true,
             "source": "models.dev"
           },
-          "status": "active",
-          "consecutive_failures": 0,
-          "latency_ms": 15395,
-          "probe": "HTTP 200"
+          "status": "dead",
+          "consecutive_failures": 1,
+          "latency_ms": null,
+          "probe": "HTTP -1"
         },
         {
           "id": "thinkingmachines/inkling-2-mini",
@@ -809,7 +810,7 @@
           },
           "status": "active",
           "consecutive_failures": 0,
-          "latency_ms": 236,
+          "latency_ms": 320,
           "probe": "HTTP 200"
         },
         {
@@ -835,7 +836,7 @@
           },
           "status": "active",
           "consecutive_failures": 0,
-          "latency_ms": 547,
+          "latency_ms": 7464,
           "probe": "HTTP 200"
         },
         {
@@ -867,7 +868,7 @@
       ],
       "quota": {
         "source": "none",
-        "checked_at": "2026-12-16T06:55:41Z",
+        "checked_at": "2026-12-16T22:06:44Z",
         "note": "no quota API; dashboard only"
       }
     },
@@ -898,7 +899,7 @@
           },
           "status": "active",
           "consecutive_failures": 0,
-          "latency_ms": 345,
+          "latency_ms": 304,
           "probe": "HTTP 200"
         },
         {
@@ -924,7 +925,7 @@
           },
           "status": "active",
           "consecutive_failures": 0,
-          "latency_ms": 344,
+          "latency_ms": 281,
           "probe": "HTTP 200"
         },
         {
@@ -932,20 +933,18 @@
           "last_verified": "2026-12-16",
           "deprecation": null,
           "capabilities": null,
-          "status": "active",
+          "status": "rate-limited",
           "consecutive_failures": 0,
-          "latency_ms": 340,
-          "probe": "HTTP 200"
+          "probe": "HTTP 429"
         },
         {
           "id": "mistral-code-fim-latest",
           "last_verified": "2026-12-16",
           "deprecation": null,
           "capabilities": null,
-          "status": "active",
+          "status": "rate-limited",
           "consecutive_failures": 0,
-          "latency_ms": 359,
-          "probe": "HTTP 200"
+          "probe": "HTTP 429"
         },
         {
           "id": "ministral-14b-2512",
@@ -971,7 +970,7 @@
           },
           "status": "active",
           "consecutive_failures": 0,
-          "latency_ms": 366,
+          "latency_ms": 351,
           "probe": "HTTP 200"
         },
         {
@@ -998,7 +997,7 @@
           },
           "status": "active",
           "consecutive_failures": 0,
-          "latency_ms": 337,
+          "latency_ms": 343,
           "probe": "HTTP 200"
         },
         {
@@ -1025,7 +1024,7 @@
           },
           "status": "active",
           "consecutive_failures": 0,
-          "latency_ms": 327,
+          "latency_ms": 270,
           "probe": "HTTP 200"
         },
         {
@@ -1052,7 +1051,7 @@
           },
           "status": "active",
           "consecutive_failures": 0,
-          "latency_ms": 345,
+          "latency_ms": 269,
           "probe": "HTTP 200"
         },
         {
@@ -1079,7 +1078,7 @@
           },
           "status": "active",
           "consecutive_failures": 0,
-          "latency_ms": 352,
+          "latency_ms": 334,
           "probe": "HTTP 200"
         },
         {
@@ -1106,7 +1105,7 @@
           },
           "status": "active",
           "consecutive_failures": 0,
-          "latency_ms": 370,
+          "latency_ms": 453,
           "probe": "HTTP 200"
         },
         {
@@ -1362,7 +1361,7 @@
           },
           "status": "active",
           "consecutive_failures": 0,
-          "latency_ms": 349,
+          "latency_ms": 330,
           "probe": "HTTP 200"
         },
         {
@@ -1389,7 +1388,7 @@
           },
           "status": "active",
           "consecutive_failures": 0,
-          "latency_ms": 365,
+          "latency_ms": 303,
           "probe": "HTTP 200"
         },
         {
@@ -1701,13 +1700,13 @@
       ],
       "quota": {
         "source": "response-headers",
-        "checked_at": "2026-12-16T06:55:41Z",
+        "checked_at": "2026-12-16T22:06:44Z",
         "headers": {
           "x-ratelimit-limit-tokens-minute": "50000",
           "x-ratelimit-remaining-tokens-minute": "49982",
           "x-ratelimit-tokens-query-cost": "9",
           "x-ratelimit-limit-req-minute": "60",
-          "x-ratelimit-remaining-req-minute": "58"
+          "x-ratelimit-remaining-req-minute": "59"
         }
       }
     },
@@ -1786,14 +1785,15 @@
             "open_weights": true,
             "source": "models.dev"
           },
-          "status": "rate-limited",
+          "status": "active",
           "consecutive_failures": 0,
-          "probe": "HTTP 429"
+          "latency_ms": 663,
+          "probe": "HTTP 200"
         }
       ],
       "quota": {
         "source": "none",
-        "checked_at": "2026-12-16T06:55:41Z",
+        "checked_at": "2026-12-16T22:06:44Z",
         "note": "no quota API; console only"
       }
     },
@@ -1802,7 +1802,17 @@
       "catalog_error": null,
       "models": [
         {
-          "id": "mimo-v2.6-flash",
+          "id": "glm-5.3",
+          "last_verified": "2026-12-16",
+          "deprecation": null,
+          "capabilities": null,
+          "status": "dead",
+          "consecutive_failures": 1,
+          "latency_ms": null,
+          "probe": "HTTP 402"
+        },
+        {
+          "id": "glm-5.3-flash",
           "last_verified": "2026-12-16",
           "deprecation": null,
           "capabilities": null,
@@ -1822,32 +1832,7 @@
           "probe": "HTTP 402"
         },
         {
-          "id": "deepseek-v4-pro:0813",
-          "last_verified": "2026-12-16",
-          "deprecation": null,
-          "capabilities": {
-            "context_window": 1000000,
-            "max_output_tokens": 384000,
-            "knowledge_cutoff": null,
-            "open_weights": true,
-            "source": "aimodelwatch"
-          },
-          "status": "dead",
-          "consecutive_failures": 1,
-          "latency_ms": null,
-          "probe": "HTTP 402"
-        },
-        {
-          "id": "clef:27b",
-          "last_verified": "2026-12-16",
-          "deprecation": null,
-          "capabilities": null,
-          "status": "not-chat",
-          "consecutive_failures": 0,
-          "probe": "HTTP 400 (not a chat model)"
-        },
-        {
-          "id": "glm-5.3",
+          "id": "nemotron-3-super",
           "last_verified": "2026-12-16",
           "deprecation": null,
           "capabilities": null,
@@ -1857,37 +1842,7 @@
           "probe": "HTTP 402"
         },
         {
-          "id": "gpt-oss:120b",
-          "last_verified": "2026-12-16",
-          "deprecation": null,
-          "capabilities": null,
-          "status": "dead",
-          "consecutive_failures": 1,
-          "latency_ms": null,
-          "probe": "HTTP 402"
-        },
-        {
-          "id": "nemotron-3-ultra",
-          "last_verified": "2026-12-16",
-          "deprecation": null,
-          "capabilities": null,
-          "status": "dead",
-          "consecutive_failures": 1,
-          "latency_ms": null,
-          "probe": "HTTP 402"
-        },
-        {
-          "id": "muse-spark-open",
-          "last_verified": "2026-12-16",
-          "deprecation": null,
-          "capabilities": null,
-          "status": "dead",
-          "consecutive_failures": 1,
-          "latency_ms": null,
-          "probe": "HTTP 402"
-        },
-        {
-          "id": "inkling-2-small",
+          "id": "glm-5.2",
           "last_verified": "2026-12-16",
           "deprecation": null,
           "capabilities": null,
@@ -1913,97 +1868,23 @@
           "probe": "HTTP 402"
         },
         {
-          "id": "mimo-v2.6-pro",
+          "id": "kimi-k2.7-code",
           "last_verified": "2026-12-16",
           "deprecation": null,
-          "capabilities": null,
+          "capabilities": {
+            "context_window": 262144,
+            "max_output_tokens": null,
+            "knowledge_cutoff": null,
+            "open_weights": true,
+            "source": "aimodelwatch"
+          },
           "status": "dead",
           "consecutive_failures": 1,
           "latency_ms": null,
           "probe": "HTTP 402"
         },
         {
-          "id": "minimax-m3",
-          "last_verified": "2026-12-16",
-          "deprecation": null,
-          "capabilities": null,
-          "status": "dead",
-          "consecutive_failures": 1,
-          "latency_ms": null,
-          "probe": "HTTP 402"
-        },
-        {
-          "id": "gemma4:31b",
-          "last_verified": "2026-12-16",
-          "deprecation": null,
-          "capabilities": null,
-          "status": "dead",
-          "consecutive_failures": 1,
-          "latency_ms": null,
-          "probe": "HTTP 402"
-        },
-        {
-          "id": "nemotron-3-super",
-          "last_verified": "2026-12-16",
-          "deprecation": null,
-          "capabilities": null,
-          "status": "dead",
-          "consecutive_failures": 1,
-          "latency_ms": null,
-          "probe": "HTTP 402"
-        },
-        {
-          "id": "ergo",
-          "last_verified": "2026-12-16",
-          "deprecation": null,
-          "capabilities": null,
-          "status": "dead",
-          "consecutive_failures": 1,
-          "latency_ms": null,
-          "probe": "HTTP 402"
-        },
-        {
-          "id": "glm-5.4",
-          "last_verified": "2026-12-16",
-          "deprecation": null,
-          "capabilities": null,
-          "status": "dead",
-          "consecutive_failures": 1,
-          "latency_ms": null,
-          "probe": "HTTP 402"
-        },
-        {
-          "id": "deepseek-v4.1-flash:1214",
-          "last_verified": "2026-12-16",
-          "deprecation": null,
-          "capabilities": null,
-          "status": "dead",
-          "consecutive_failures": 1,
-          "latency_ms": null,
-          "probe": "HTTP 402"
-        },
-        {
-          "id": "hy4",
-          "last_verified": "2026-12-16",
-          "deprecation": null,
-          "capabilities": null,
-          "status": "dead",
-          "consecutive_failures": 1,
-          "latency_ms": null,
-          "probe": "HTTP 402"
-        },
-        {
-          "id": "glm-5.3-flash",
-          "last_verified": "2026-12-16",
-          "deprecation": null,
-          "capabilities": null,
-          "status": "dead",
-          "consecutive_failures": 1,
-          "latency_ms": null,
-          "probe": "HTTP 402"
-        },
-        {
-          "id": "deepseek-v4.1-flash:1017",
+          "id": "inkling-2-small",
           "last_verified": "2026-12-16",
           "deprecation": null,
           "capabilities": null,
@@ -2029,6 +1910,62 @@
           "probe": "HTTP 402"
         },
         {
+          "id": "kimi-k3.1-pro",
+          "last_verified": "2026-12-16",
+          "deprecation": null,
+          "capabilities": {
+            "context_window": 1048576,
+            "max_output_tokens": null,
+            "knowledge_cutoff": null,
+            "open_weights": false,
+            "source": "aimodelwatch"
+          },
+          "status": "dead",
+          "consecutive_failures": 1,
+          "latency_ms": null,
+          "probe": "HTTP 402"
+        },
+        {
+          "id": "nemotron-3-ultra",
+          "last_verified": "2026-12-16",
+          "deprecation": null,
+          "capabilities": null,
+          "status": "dead",
+          "consecutive_failures": 1,
+          "latency_ms": null,
+          "probe": "HTTP 402"
+        },
+        {
+          "id": "hy4",
+          "last_verified": "2026-12-16",
+          "deprecation": null,
+          "capabilities": null,
+          "status": "dead",
+          "consecutive_failures": 1,
+          "latency_ms": null,
+          "probe": "HTTP 402"
+        },
+        {
+          "id": "gpt-oss:20b",
+          "last_verified": "2026-12-16",
+          "deprecation": null,
+          "capabilities": null,
+          "status": "dead",
+          "consecutive_failures": 1,
+          "latency_ms": null,
+          "probe": "HTTP 402"
+        },
+        {
+          "id": "deepseek-v4.1-flash:1214",
+          "last_verified": "2026-12-16",
+          "deprecation": null,
+          "capabilities": null,
+          "status": "dead",
+          "consecutive_failures": 1,
+          "latency_ms": null,
+          "probe": "HTTP 402"
+        },
+        {
           "id": "beam",
           "last_verified": "2026-12-16",
           "deprecation": null,
@@ -2039,16 +1976,39 @@
           "probe": "HTTP 402"
         },
         {
-          "id": "kimi-k2.7-code",
+          "id": "clef:27b",
           "last_verified": "2026-12-16",
           "deprecation": null,
-          "capabilities": {
-            "context_window": 262144,
-            "max_output_tokens": null,
-            "knowledge_cutoff": null,
-            "open_weights": true,
-            "source": "aimodelwatch"
-          },
+          "capabilities": null,
+          "status": "not-chat",
+          "consecutive_failures": 0,
+          "probe": "HTTP 400 (not a chat model)"
+        },
+        {
+          "id": "mimo-v2.6-flash",
+          "last_verified": "2026-12-16",
+          "deprecation": null,
+          "capabilities": null,
+          "status": "dead",
+          "consecutive_failures": 1,
+          "latency_ms": null,
+          "probe": "HTTP 402"
+        },
+        {
+          "id": "ergo",
+          "last_verified": "2026-12-16",
+          "deprecation": null,
+          "capabilities": null,
+          "status": "dead",
+          "consecutive_failures": 1,
+          "latency_ms": null,
+          "probe": "HTTP 402"
+        },
+        {
+          "id": "gpt-oss:120b",
+          "last_verified": "2026-12-16",
+          "deprecation": null,
+          "capabilities": null,
           "status": "dead",
           "consecutive_failures": 1,
           "latency_ms": null,
@@ -2071,7 +2031,7 @@
           "probe": "HTTP 402"
         },
         {
-          "id": "glm-5.2",
+          "id": "gemma4:31b",
           "last_verified": "2026-12-16",
           "deprecation": null,
           "capabilities": null,
@@ -2081,14 +2041,44 @@
           "probe": "HTTP 402"
         },
         {
-          "id": "kimi-k3.1-pro",
+          "id": "mimo-v2.6-pro",
+          "last_verified": "2026-12-16",
+          "deprecation": null,
+          "capabilities": null,
+          "status": "dead",
+          "consecutive_failures": 1,
+          "latency_ms": null,
+          "probe": "HTTP 402"
+        },
+        {
+          "id": "muse-spark-open",
+          "last_verified": "2026-12-16",
+          "deprecation": null,
+          "capabilities": null,
+          "status": "dead",
+          "consecutive_failures": 1,
+          "latency_ms": null,
+          "probe": "HTTP 402"
+        },
+        {
+          "id": "glm-5.4",
+          "last_verified": "2026-12-16",
+          "deprecation": null,
+          "capabilities": null,
+          "status": "dead",
+          "consecutive_failures": 1,
+          "latency_ms": null,
+          "probe": "HTTP 402"
+        },
+        {
+          "id": "deepseek-v4-pro:0813",
           "last_verified": "2026-12-16",
           "deprecation": null,
           "capabilities": {
-            "context_window": 1048576,
-            "max_output_tokens": null,
+            "context_window": 1000000,
+            "max_output_tokens": 384000,
             "knowledge_cutoff": null,
-            "open_weights": false,
+            "open_weights": true,
             "source": "aimodelwatch"
           },
           "status": "dead",
@@ -2097,7 +2087,17 @@
           "probe": "HTTP 402"
         },
         {
-          "id": "gpt-oss:20b",
+          "id": "minimax-m3",
+          "last_verified": "2026-12-16",
+          "deprecation": null,
+          "capabilities": null,
+          "status": "dead",
+          "consecutive_failures": 1,
+          "latency_ms": null,
+          "probe": "HTTP 402"
+        },
+        {
+          "id": "deepseek-v4.1-flash:1017",
           "last_verified": "2026-12-16",
           "deprecation": null,
           "capabilities": null,
@@ -2119,7 +2119,7 @@
       ],
       "quota": {
         "source": "none",
-        "checked_at": "2026-12-16T06:55:41Z",
+        "checked_at": "2026-12-16T22:06:44Z",
         "note": "no quota API; settings page only"
       }
     },
@@ -2154,13 +2154,13 @@
           },
           "status": "deprecated",
           "consecutive_failures": 0,
-          "latency_ms": 201,
+          "latency_ms": 230,
           "probe": "HTTP 200"
         }
       ],
       "quota": {
         "source": "none",
-        "checked_at": "2026-12-16T06:55:41Z",
+        "checked_at": "2026-12-16T22:06:44Z",
         "note": "no documented quota endpoint"
       }
     },
@@ -2193,42 +2193,13 @@
           "probe": "HTTP 400 (not a chat model)"
         },
         {
-          "id": "meta/muse-ember-1.1:free",
-          "last_verified": "2026-12-16",
-          "deprecation": null,
-          "capabilities": {
-            "context_window": 1048576,
-            "max_output_tokens": 524288,
-            "tool_call": true,
-            "reasoning": true,
-            "modalities": {
-              "input": [
-                "text",
-                "image",
-                "video",
-                "pdf",
-                "audio"
-              ],
-              "output": [
-                "text"
-              ]
-            },
-            "open_weights": false,
-            "source": "models.dev"
-          },
-          "status": "active",
-          "consecutive_failures": 0,
-          "latency_ms": 1042,
-          "probe": "HTTP 200"
-        },
-        {
           "id": "~recursive/flint-latest:free",
           "last_verified": "2026-12-16",
           "deprecation": null,
           "capabilities": null,
           "status": "active",
           "consecutive_failures": 0,
-          "latency_ms": 1459,
+          "latency_ms": 776,
           "probe": "HTTP 200"
         },
         {
@@ -2253,7 +2224,7 @@
           },
           "status": "active",
           "consecutive_failures": 0,
-          "latency_ms": 767,
+          "latency_ms": 698,
           "probe": "HTTP 200"
         },
         {
@@ -2354,9 +2325,10 @@
             "open_weights": false,
             "source": "models.dev"
           },
-          "status": "rate-limited",
+          "status": "active",
           "consecutive_failures": 0,
-          "probe": "HTTP 429"
+          "latency_ms": 3161,
+          "probe": "HTTP 200"
         },
         {
           "id": "z-ai/glm-5.3:free",
@@ -2378,9 +2350,10 @@
             "open_weights": true,
             "source": "models.dev"
           },
-          "status": "rate-limited",
+          "status": "active",
           "consecutive_failures": 0,
-          "probe": "HTTP 429"
+          "latency_ms": 849,
+          "probe": "HTTP 200"
         },
         {
           "id": "nvidia/nemotron-3.5-lightning:free",
@@ -2515,7 +2488,7 @@
       ],
       "quota": {
         "source": "key-endpoint",
-        "checked_at": "2026-12-16T06:55:41Z",
+        "checked_at": "2026-12-16T22:06:44Z",
         "limit": 100,
         "limit_remaining": 100,
         "usage_daily": 0,
@@ -2523,7 +2496,7 @@
       }
     },
     "llm7": {
-      "catalog_count": 95,
+      "catalog_count": 92,
       "catalog_error": null,
       "models": [
         {
@@ -2578,7 +2551,7 @@
           "capabilities": null,
           "status": "active",
           "consecutive_failures": 0,
-          "latency_ms": 924,
+          "latency_ms": 1023,
           "probe": "HTTP 200"
         },
         {
@@ -2598,7 +2571,7 @@
           "capabilities": null,
           "status": "active",
           "consecutive_failures": 0,
-          "latency_ms": 733,
+          "latency_ms": 755,
           "probe": "HTTP 200"
         },
         {
@@ -2608,7 +2581,7 @@
           "capabilities": null,
           "status": "active",
           "consecutive_failures": 0,
-          "latency_ms": 1079,
+          "latency_ms": 272,
           "probe": "HTTP 200"
         },
         {
@@ -2642,9 +2615,9 @@
       ],
       "quota": {
         "source": "response-headers",
-        "checked_at": "2026-12-16T06:55:41Z",
+        "checked_at": "2026-12-16T22:06:44Z",
         "headers": {
-          "retry-after": "89790"
+          "retry-after": "89088"
         }
       }
     }
