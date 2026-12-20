@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-19T18:10:26Z",
+  "generated_at": "2026-12-20T18:12:59Z",
   "lanes": {
     "groq": {
       "catalog_count": 11,
       "catalog_error": null,
       "models": [
         {
-          "id": "whisper-large-v3",
-          "last_verified": "2026-12-19",
+          "id": "whisper-large-v3-turbo",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 448,
@@ -30,8 +30,105 @@
           "probe": "skipped (non-chat model id)"
         },
         {
+          "id": "whisper-large-v3",
+          "last_verified": "2026-12-20",
+          "deprecation": null,
+          "capabilities": {
+            "context_window": 448,
+            "max_output_tokens": 448,
+            "tool_call": false,
+            "reasoning": false,
+            "modalities": {
+              "input": [
+                "audio"
+              ],
+              "output": [
+                "text"
+              ]
+            },
+            "open_weights": true,
+            "source": "models.dev"
+          },
+          "status": "not-chat",
+          "consecutive_failures": 0,
+          "probe": "skipped (non-chat model id)"
+        },
+        {
+          "id": "meta-llama/llama-prompt-guard-2-86m",
+          "last_verified": "2026-12-20",
+          "deprecation": null,
+          "capabilities": {
+            "context_window": 512,
+            "max_output_tokens": 512,
+            "tool_call": false,
+            "reasoning": false,
+            "modalities": {
+              "input": [
+                "text"
+              ],
+              "output": [
+                "text"
+              ]
+            },
+            "open_weights": true,
+            "source": "models.dev"
+          },
+          "status": "not-chat",
+          "consecutive_failures": 0,
+          "probe": "skipped (non-chat model id)"
+        },
+        {
+          "id": "openai/gpt-oss-safeguard-20b",
+          "last_verified": "2026-12-20",
+          "deprecation": null,
+          "capabilities": {
+            "context_window": 131072,
+            "max_output_tokens": 65536,
+            "tool_call": true,
+            "reasoning": true,
+            "modalities": {
+              "input": [
+                "text"
+              ],
+              "output": [
+                "text"
+              ]
+            },
+            "open_weights": true,
+            "source": "models.dev"
+          },
+          "status": "not-chat",
+          "consecutive_failures": 0,
+          "probe": "skipped (non-chat model id)"
+        },
+        {
+          "id": "allam-2-7b",
+          "last_verified": "2026-12-20",
+          "deprecation": null,
+          "capabilities": {
+            "context_window": 4096,
+            "max_output_tokens": 4096,
+            "tool_call": false,
+            "reasoning": false,
+            "modalities": {
+              "input": [
+                "text"
+              ],
+              "output": [
+                "text"
+              ]
+            },
+            "open_weights": true,
+            "source": "models.dev"
+          },
+          "status": "active",
+          "consecutive_failures": 0,
+          "latency_ms": 259,
+          "probe": "HTTP 200"
+        },
+        {
           "id": "qwen/qwen3.8-27b",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 131072,
@@ -52,86 +149,12 @@
           },
           "status": "active",
           "consecutive_failures": 0,
-          "latency_ms": 138,
-          "probe": "HTTP 200"
-        },
-        {
-          "id": "openai/gpt-oss-safeguard-20b",
-          "last_verified": "2026-12-19",
-          "deprecation": null,
-          "capabilities": {
-            "context_window": 131072,
-            "max_output_tokens": 65536,
-            "tool_call": true,
-            "reasoning": true,
-            "modalities": {
-              "input": [
-                "text"
-              ],
-              "output": [
-                "text"
-              ]
-            },
-            "open_weights": true,
-            "source": "models.dev"
-          },
-          "status": "not-chat",
-          "consecutive_failures": 0,
-          "probe": "skipped (non-chat model id)"
-        },
-        {
-          "id": "openai/gpt-oss-20b",
-          "last_verified": "2026-12-19",
-          "deprecation": null,
-          "capabilities": {
-            "context_window": 131072,
-            "max_output_tokens": 65536,
-            "tool_call": true,
-            "reasoning": true,
-            "modalities": {
-              "input": [
-                "text"
-              ],
-              "output": [
-                "text"
-              ]
-            },
-            "open_weights": true,
-            "source": "models.dev"
-          },
-          "status": "active",
-          "consecutive_failures": 0,
-          "latency_ms": 205,
-          "probe": "HTTP 200"
-        },
-        {
-          "id": "allam-2-7b",
-          "last_verified": "2026-12-19",
-          "deprecation": null,
-          "capabilities": {
-            "context_window": 4096,
-            "max_output_tokens": 4096,
-            "tool_call": false,
-            "reasoning": false,
-            "modalities": {
-              "input": [
-                "text"
-              ],
-              "output": [
-                "text"
-              ]
-            },
-            "open_weights": true,
-            "source": "models.dev"
-          },
-          "status": "active",
-          "consecutive_failures": 0,
-          "latency_ms": 289,
+          "latency_ms": 80,
           "probe": "HTTP 200"
         },
         {
           "id": "meta-llama/llama-prompt-guard-2-22m",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 512,
@@ -141,30 +164,6 @@
             "modalities": {
               "input": [
                 "text"
-              ],
-              "output": [
-                "text"
-              ]
-            },
-            "open_weights": true,
-            "source": "models.dev"
-          },
-          "status": "not-chat",
-          "consecutive_failures": 0,
-          "probe": "skipped (non-chat model id)"
-        },
-        {
-          "id": "whisper-large-v3-turbo",
-          "last_verified": "2026-12-19",
-          "deprecation": null,
-          "capabilities": {
-            "context_window": 448,
-            "max_output_tokens": 448,
-            "tool_call": false,
-            "reasoning": false,
-            "modalities": {
-              "input": [
-                "audio"
               ],
               "output": [
                 "text"
@@ -179,7 +178,7 @@
         },
         {
           "id": "canopylabs/orpheus-arabic-saudi",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 4000,
@@ -202,12 +201,12 @@
           "probe": "HTTP 400 (not a chat model)"
         },
         {
-          "id": "meta-llama/llama-prompt-guard-2-86m",
-          "last_verified": "2026-12-19",
+          "id": "canopylabs/orpheus-v1-english",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
-            "context_window": 512,
-            "max_output_tokens": 512,
+            "context_window": 4000,
+            "max_output_tokens": 50000,
             "tool_call": false,
             "reasoning": false,
             "modalities": {
@@ -215,19 +214,19 @@
                 "text"
               ],
               "output": [
-                "text"
+                "audio"
               ]
             },
-            "open_weights": true,
+            "open_weights": false,
             "source": "models.dev"
           },
           "status": "not-chat",
           "consecutive_failures": 0,
-          "probe": "skipped (non-chat model id)"
+          "probe": "HTTP 400 (not a chat model)"
         },
         {
-          "id": "openai/gpt-oss-120b",
-          "last_verified": "2026-12-19",
+          "id": "openai/gpt-oss-20b",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 131072,
@@ -247,37 +246,38 @@
           },
           "status": "active",
           "consecutive_failures": 0,
-          "latency_ms": 219,
+          "latency_ms": 168,
           "probe": "HTTP 200"
         },
         {
-          "id": "canopylabs/orpheus-v1-english",
-          "last_verified": "2026-12-19",
+          "id": "openai/gpt-oss-120b",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
-            "context_window": 4000,
-            "max_output_tokens": 50000,
-            "tool_call": false,
-            "reasoning": false,
+            "context_window": 131072,
+            "max_output_tokens": 65536,
+            "tool_call": true,
+            "reasoning": true,
             "modalities": {
               "input": [
                 "text"
               ],
               "output": [
-                "audio"
+                "text"
               ]
             },
-            "open_weights": false,
+            "open_weights": true,
             "source": "models.dev"
           },
-          "status": "not-chat",
+          "status": "active",
           "consecutive_failures": 0,
-          "probe": "HTTP 400 (not a chat model)"
+          "latency_ms": 242,
+          "probe": "HTTP 200"
         }
       ],
       "quota": {
         "source": "response-headers",
-        "checked_at": "2026-12-19T18:10:26Z",
+        "checked_at": "2026-12-20T18:12:59Z",
         "headers": {
           "x-ratelimit-limit-requests": "100",
           "x-ratelimit-limit-tokens": "8000",
@@ -294,7 +294,7 @@
       "models": [
         {
           "id": "bigcode/starcoder2-15b",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "dead",
@@ -304,7 +304,7 @@
         },
         {
           "id": "fastino/gliner2-pii",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "dead",
@@ -314,7 +314,7 @@
         },
         {
           "id": "google/gemma-3-12b-it",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "dead",
@@ -324,7 +324,7 @@
         },
         {
           "id": "google/gemma-3-4b-it",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "dead",
@@ -334,7 +334,7 @@
         },
         {
           "id": "minimaxai/minimax-m3.1-flash",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 262144,
@@ -361,7 +361,7 @@
         },
         {
           "id": "moonshotai/kimi-k3.1-pro",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 1048576,
@@ -388,7 +388,7 @@
         },
         {
           "id": "nvidia/ai-synthetic-video-detector",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "not-chat",
@@ -397,7 +397,7 @@
         },
         {
           "id": "nvidia/cosmos-reason2-8b",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "dead",
@@ -407,7 +407,7 @@
         },
         {
           "id": "nvidia/embed-qa-4",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "not-chat",
@@ -416,7 +416,7 @@
         },
         {
           "id": "nvidia/ising-calibration-1.5-31b",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 131072,
@@ -441,7 +441,7 @@
         },
         {
           "id": "nvidia/llama-3.1-nemoguard-8b-topic-control",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "not-chat",
@@ -450,7 +450,7 @@
         },
         {
           "id": "nvidia/llama-3.1-nemotron-safety-guard-8b-v3",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 8192,
@@ -474,7 +474,7 @@
         },
         {
           "id": "nvidia/llama-3.2-nemoretriever-1b-vlm-embed-v1",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "not-chat",
@@ -483,7 +483,7 @@
         },
         {
           "id": "nvidia/llama-3.2-nv-embedqa-1b-v1",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "not-chat",
@@ -492,7 +492,7 @@
         },
         {
           "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 256000,
@@ -515,12 +515,12 @@
           },
           "status": "active",
           "consecutive_failures": 0,
-          "latency_ms": 311,
+          "latency_ms": 280,
           "probe": "HTTP 200"
         },
         {
           "id": "nvidia/nemotron-3-ultra-550b-a55b",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 1000000,
@@ -544,7 +544,7 @@
         },
         {
           "id": "nvidia/nemotron-3.5-bolt-e4b",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 65536,
@@ -569,7 +569,7 @@
         },
         {
           "id": "nvidia/nemotron-3.5-decision-8b",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "dead",
@@ -579,7 +579,7 @@
         },
         {
           "id": "nvidia/nemotron-3.5-embed-1b",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "not-chat",
@@ -588,7 +588,7 @@
         },
         {
           "id": "nvidia/nemotron-3.5-embed-8b",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "not-chat",
@@ -597,7 +597,7 @@
         },
         {
           "id": "nvidia/nemotron-3.5-lightning-30b-a3b",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 1048576,
@@ -617,12 +617,12 @@
           },
           "status": "active",
           "consecutive_failures": 0,
-          "latency_ms": 281,
+          "latency_ms": 441,
           "probe": "HTTP 200"
         },
         {
           "id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 1048576,
@@ -644,12 +644,12 @@
           },
           "status": "active",
           "consecutive_failures": 0,
-          "latency_ms": 530,
+          "latency_ms": 354,
           "probe": "HTTP 200"
         },
         {
           "id": "nvidia/nv-embedqa-mistral-7b-v2",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "not-chat",
@@ -658,7 +658,7 @@
         },
         {
           "id": "nvidia/nvclip",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "dead",
@@ -668,7 +668,7 @@
         },
         {
           "id": "nvidia/riva-translate-4b-instruct-v2",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 8192,
@@ -693,7 +693,7 @@
         },
         {
           "id": "perplexity-ai/pplx-decider-v1.3",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "dead",
@@ -703,7 +703,7 @@
         },
         {
           "id": "poolside/laguna-xs-2.1",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 262144,
@@ -723,12 +723,12 @@
           },
           "status": "active",
           "consecutive_failures": 0,
-          "latency_ms": 5136,
+          "latency_ms": 7921,
           "probe": "HTTP 200"
         },
         {
           "id": "qwen/qwen4-35b-a3b",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 1048576,
@@ -749,12 +749,12 @@
           },
           "status": "active",
           "consecutive_failures": 0,
-          "latency_ms": 26245,
+          "latency_ms": 597,
           "probe": "HTTP 200"
         },
         {
           "id": "snowflake/arctic-embed-l",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "not-chat",
@@ -763,7 +763,7 @@
         },
         {
           "id": "stepfun-ai/step-5-preview",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 1048576,
@@ -789,7 +789,7 @@
         },
         {
           "id": "thinkingmachines/inkling-2-mini",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 1048576,
@@ -809,12 +809,12 @@
           },
           "status": "active",
           "consecutive_failures": 0,
-          "latency_ms": 1109,
+          "latency_ms": 18384,
           "probe": "HTTP 200"
         },
         {
           "id": "thinkingmachines/inkling-2-small",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 1048576,
@@ -835,12 +835,12 @@
           },
           "status": "active",
           "consecutive_failures": 0,
-          "latency_ms": 22469,
+          "latency_ms": 1740,
           "probe": "HTTP 200"
         },
         {
           "id": "z-ai/glm-5.3-flash",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 1000000,
@@ -867,7 +867,7 @@
       ],
       "quota": {
         "source": "none",
-        "checked_at": "2026-12-19T18:10:26Z",
+        "checked_at": "2026-12-20T18:12:59Z",
         "note": "no quota API; dashboard only"
       }
     },
@@ -877,7 +877,7 @@
       "models": [
         {
           "id": "codestral-2508",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 256000,
@@ -898,12 +898,12 @@
           },
           "status": "active",
           "consecutive_failures": 0,
-          "latency_ms": 347,
+          "latency_ms": 748,
           "probe": "HTTP 200"
         },
         {
           "id": "codestral-latest",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 256000,
@@ -924,12 +924,12 @@
           },
           "status": "active",
           "consecutive_failures": 0,
-          "latency_ms": 324,
+          "latency_ms": 393,
           "probe": "HTTP 200"
         },
         {
           "id": "mistral-code-latest",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "rate-limited",
@@ -938,7 +938,7 @@
         },
         {
           "id": "mistral-code-fim-latest",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "rate-limited",
@@ -947,7 +947,7 @@
         },
         {
           "id": "ministral-14b-2512",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 262144,
@@ -969,12 +969,12 @@
           },
           "status": "active",
           "consecutive_failures": 0,
-          "latency_ms": 351,
+          "latency_ms": 383,
           "probe": "HTTP 200"
         },
         {
           "id": "ministral-14b-latest",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 262144,
@@ -996,12 +996,12 @@
           },
           "status": "active",
           "consecutive_failures": 0,
-          "latency_ms": 413,
+          "latency_ms": 384,
           "probe": "HTTP 200"
         },
         {
           "id": "ministral-3b-2512",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 131072,
@@ -1023,12 +1023,12 @@
           },
           "status": "active",
           "consecutive_failures": 0,
-          "latency_ms": 309,
+          "latency_ms": 420,
           "probe": "HTTP 200"
         },
         {
           "id": "ministral-3b-latest",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 131072,
@@ -1050,12 +1050,12 @@
           },
           "status": "active",
           "consecutive_failures": 0,
-          "latency_ms": 336,
+          "latency_ms": 357,
           "probe": "HTTP 200"
         },
         {
           "id": "ministral-8b-2512",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 262144,
@@ -1077,12 +1077,12 @@
           },
           "status": "active",
           "consecutive_failures": 0,
-          "latency_ms": 337,
+          "latency_ms": 431,
           "probe": "HTTP 200"
         },
         {
           "id": "ministral-8b-latest",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 262144,
@@ -1104,12 +1104,12 @@
           },
           "status": "active",
           "consecutive_failures": 0,
-          "latency_ms": 397,
+          "latency_ms": 459,
           "probe": "HTTP 200"
         },
         {
           "id": "mistral-medium-latest",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": {
             "status": "deprecated",
             "retires_on": "2027-04-30",
@@ -1140,7 +1140,7 @@
         },
         {
           "id": "mistral-medium",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": {
             "status": "deprecated",
             "retires_on": "2026-08-31",
@@ -1171,7 +1171,7 @@
         },
         {
           "id": "mistral-medium-3-5",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "rate-limited",
@@ -1180,7 +1180,7 @@
         },
         {
           "id": "mistral-medium-3.5",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "rate-limited",
@@ -1189,7 +1189,7 @@
         },
         {
           "id": "mistral-medium-3",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "rate-limited",
@@ -1198,7 +1198,7 @@
         },
         {
           "id": "mistral-medium-2604",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 262144,
@@ -1224,7 +1224,7 @@
         },
         {
           "id": "mistral-vibe-cli-latest",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "rate-limited",
@@ -1233,7 +1233,7 @@
         },
         {
           "id": "mistral-vibe-cli-with-tools",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "rate-limited",
@@ -1242,7 +1242,7 @@
         },
         {
           "id": "magistral-medium-latest",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 262144,
@@ -1268,7 +1268,7 @@
         },
         {
           "id": "mistral-small-2603",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 262144,
@@ -1294,7 +1294,7 @@
         },
         {
           "id": "mistral-small-latest",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 262144,
@@ -1320,7 +1320,7 @@
         },
         {
           "id": "mistral-vibe-cli-fast",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "rate-limited",
@@ -1329,7 +1329,7 @@
         },
         {
           "id": "magistral-small-latest",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "rate-limited",
@@ -1338,7 +1338,7 @@
         },
         {
           "id": "voxtral-small-2507",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 32768,
@@ -1360,12 +1360,12 @@
           },
           "status": "active",
           "consecutive_failures": 0,
-          "latency_ms": 302,
+          "latency_ms": 458,
           "probe": "HTTP 200"
         },
         {
           "id": "voxtral-small-latest",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 32768,
@@ -1387,12 +1387,12 @@
           },
           "status": "active",
           "consecutive_failures": 0,
-          "latency_ms": 336,
+          "latency_ms": 386,
           "probe": "HTTP 200"
         },
         {
           "id": "codestral-embed",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 8192,
@@ -1407,7 +1407,7 @@
         },
         {
           "id": "codestral-embed-2505",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 8192,
@@ -1422,7 +1422,7 @@
         },
         {
           "id": "mistral-embed-2312",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 8000,
@@ -1446,7 +1446,7 @@
         },
         {
           "id": "mistral-embed",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 8000,
@@ -1470,7 +1470,7 @@
         },
         {
           "id": "mistral-moderation-2603",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "not-chat",
@@ -1479,7 +1479,7 @@
         },
         {
           "id": "mistral-ocr-2512",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "not-chat",
@@ -1488,7 +1488,7 @@
         },
         {
           "id": "mistral-ocr-3-0",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "not-chat",
@@ -1497,7 +1497,7 @@
         },
         {
           "id": "mistral-ocr-3",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "not-chat",
@@ -1506,7 +1506,7 @@
         },
         {
           "id": "mistral-ocr-latest",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "not-chat",
@@ -1515,7 +1515,7 @@
         },
         {
           "id": "mistral-ocr-4",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "not-chat",
@@ -1524,7 +1524,7 @@
         },
         {
           "id": "mistral-ocr-4-1",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "not-chat",
@@ -1533,7 +1533,7 @@
         },
         {
           "id": "voxtral-mini-2602",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "not-chat",
@@ -1542,7 +1542,7 @@
         },
         {
           "id": "voxtral-mini-latest",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 0,
@@ -1566,7 +1566,7 @@
         },
         {
           "id": "voxtral-mini-transcribe-3",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "not-chat",
@@ -1575,7 +1575,7 @@
         },
         {
           "id": "voxtral-mini-transcribe-3-0",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "not-chat",
@@ -1584,7 +1584,7 @@
         },
         {
           "id": "voxtral-mini-transcribe-realtime-2602",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "not-chat",
@@ -1593,7 +1593,7 @@
         },
         {
           "id": "voxtral-mini-realtime-2602",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "not-chat",
@@ -1602,7 +1602,7 @@
         },
         {
           "id": "voxtral-mini-realtime-latest",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "not-chat",
@@ -1611,7 +1611,7 @@
         },
         {
           "id": "voxtral-mini-transcribe-realtime-3",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "not-chat",
@@ -1620,7 +1620,7 @@
         },
         {
           "id": "voxtral-mini-transcribe-realtime-3-0",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "not-chat",
@@ -1629,7 +1629,7 @@
         },
         {
           "id": "voxtral-small-transcribe-3",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "not-chat",
@@ -1638,7 +1638,7 @@
         },
         {
           "id": "voxtral-small-transcribe-3-0",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "not-chat",
@@ -1647,7 +1647,7 @@
         },
         {
           "id": "voxtral-mini-tts-2603",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "not-chat",
@@ -1656,7 +1656,7 @@
         },
         {
           "id": "voxtral-mini-tts-latest",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 0,
@@ -1680,7 +1680,7 @@
         },
         {
           "id": "voxtral-mini-tts-3-0",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "not-chat",
@@ -1689,7 +1689,7 @@
         },
         {
           "id": "voxtral-mini-tts-3",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "not-chat",
@@ -1699,7 +1699,7 @@
       ],
       "quota": {
         "source": "response-headers",
-        "checked_at": "2026-12-19T18:10:26Z",
+        "checked_at": "2026-12-20T18:12:59Z",
         "headers": {
           "x-ratelimit-limit-tokens-minute": "50000",
           "x-ratelimit-remaining-tokens-minute": "49982",
@@ -1715,7 +1715,7 @@
       "models": [
         {
           "id": "glm-4.7-flash",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 202752,
@@ -1733,13 +1733,14 @@
             "open_weights": true,
             "source": "models.dev"
           },
-          "status": "rate-limited",
+          "status": "active",
           "consecutive_failures": 0,
-          "probe": "HTTP 429"
+          "latency_ms": 863,
+          "probe": "HTTP 200"
         },
         {
           "id": "glm-4.5-flash",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 131072,
@@ -1759,12 +1760,12 @@
           },
           "status": "active",
           "consecutive_failures": 0,
-          "latency_ms": 28316,
+          "latency_ms": 1319,
           "probe": "HTTP 200"
         },
         {
           "id": "glm-4.6v-flash",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 131072,
@@ -1791,7 +1792,7 @@
       ],
       "quota": {
         "source": "none",
-        "checked_at": "2026-12-19T18:10:26Z",
+        "checked_at": "2026-12-20T18:12:59Z",
         "note": "no quota API; console only"
       }
     },
@@ -1800,44 +1801,8 @@
       "catalog_error": null,
       "models": [
         {
-          "id": "glm-5.4",
-          "last_verified": "2026-12-19",
-          "deprecation": null,
-          "capabilities": null,
-          "status": "dead",
-          "consecutive_failures": 1,
-          "latency_ms": null,
-          "probe": "HTTP 402"
-        },
-        {
-          "id": "kimi-k3",
-          "last_verified": "2026-12-19",
-          "deprecation": null,
-          "capabilities": {
-            "context_window": 1048576,
-            "max_output_tokens": null,
-            "knowledge_cutoff": null,
-            "open_weights": false,
-            "source": "aimodelwatch"
-          },
-          "status": "dead",
-          "consecutive_failures": 1,
-          "latency_ms": null,
-          "probe": "HTTP 402"
-        },
-        {
-          "id": "glm-5.2",
-          "last_verified": "2026-12-19",
-          "deprecation": null,
-          "capabilities": null,
-          "status": "dead",
-          "consecutive_failures": 1,
-          "latency_ms": null,
-          "probe": "HTTP 402"
-        },
-        {
           "id": "mimo-v2.6-pro",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "dead",
@@ -1846,8 +1811,8 @@
           "probe": "HTTP 402"
         },
         {
-          "id": "nemotron-3-ultra",
-          "last_verified": "2026-12-19",
+          "id": "gpt-oss:20b",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "dead",
@@ -1856,128 +1821,8 @@
           "probe": "HTTP 402"
         },
         {
-          "id": "hy4",
-          "last_verified": "2026-12-19",
-          "deprecation": null,
-          "capabilities": null,
-          "status": "dead",
-          "consecutive_failures": 1,
-          "latency_ms": null,
-          "probe": "HTTP 402"
-        },
-        {
-          "id": "deepseek-v4.1-flash:1017",
-          "last_verified": "2026-12-19",
-          "deprecation": null,
-          "capabilities": null,
-          "status": "dead",
-          "consecutive_failures": 1,
-          "latency_ms": null,
-          "probe": "HTTP 402"
-        },
-        {
-          "id": "glm-5.3-flash",
-          "last_verified": "2026-12-19",
-          "deprecation": null,
-          "capabilities": null,
-          "status": "dead",
-          "consecutive_failures": 1,
-          "latency_ms": null,
-          "probe": "HTTP 402"
-        },
-        {
-          "id": "beam",
-          "last_verified": "2026-12-19",
-          "deprecation": null,
-          "capabilities": null,
-          "status": "dead",
-          "consecutive_failures": 1,
-          "latency_ms": null,
-          "probe": "HTTP 402"
-        },
-        {
-          "id": "inkling-2-small",
-          "last_verified": "2026-12-19",
-          "deprecation": null,
-          "capabilities": null,
-          "status": "dead",
-          "consecutive_failures": 1,
-          "latency_ms": null,
-          "probe": "HTTP 402"
-        },
-        {
-          "id": "gpt-oss:120b",
-          "last_verified": "2026-12-19",
-          "deprecation": null,
-          "capabilities": null,
-          "status": "dead",
-          "consecutive_failures": 1,
-          "latency_ms": null,
-          "probe": "HTTP 402"
-        },
-        {
-          "id": "nemotron-3-super",
-          "last_verified": "2026-12-19",
-          "deprecation": null,
-          "capabilities": null,
-          "status": "dead",
-          "consecutive_failures": 1,
-          "latency_ms": null,
-          "probe": "HTTP 402"
-        },
-        {
-          "id": "ergo",
-          "last_verified": "2026-12-19",
-          "deprecation": null,
-          "capabilities": null,
-          "status": "dead",
-          "consecutive_failures": 1,
-          "latency_ms": null,
-          "probe": "HTTP 402"
-        },
-        {
-          "id": "glm-5.3",
-          "last_verified": "2026-12-19",
-          "deprecation": null,
-          "capabilities": null,
-          "status": "dead",
-          "consecutive_failures": 1,
-          "latency_ms": null,
-          "probe": "HTTP 402"
-        },
-        {
-          "id": "deepseek-v4.1-flash",
-          "last_verified": "2026-12-19",
-          "deprecation": null,
-          "capabilities": null,
-          "status": "dead",
-          "consecutive_failures": 1,
-          "latency_ms": null,
-          "probe": "HTTP 402"
-        },
-        {
-          "id": "deepseek-v4.1-flash:1214",
-          "last_verified": "2026-12-19",
-          "deprecation": null,
-          "capabilities": null,
-          "status": "dead",
-          "consecutive_failures": 1,
-          "latency_ms": null,
-          "probe": "HTTP 402"
-        },
-        {
-          "id": "muse-spark-open",
-          "last_verified": "2026-12-19",
-          "deprecation": null,
-          "capabilities": null,
-          "status": "dead",
-          "consecutive_failures": 1,
-          "latency_ms": null,
-          "probe": "HTTP 402"
-        },
-        {
-          "id": "kimi-k2.6",
-          "last_verified": "2026-12-19",
+          "id": "kimi-k2.7-code",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 262144,
@@ -1992,8 +1837,47 @@
           "probe": "HTTP 402"
         },
         {
+          "id": "nemotron-3-super",
+          "last_verified": "2026-12-20",
+          "deprecation": null,
+          "capabilities": null,
+          "status": "dead",
+          "consecutive_failures": 1,
+          "latency_ms": null,
+          "probe": "HTTP 402"
+        },
+        {
+          "id": "clef-2:35b-a3b",
+          "last_verified": "2026-12-20",
+          "deprecation": null,
+          "capabilities": null,
+          "status": "not-chat",
+          "consecutive_failures": 0,
+          "probe": "HTTP 400 (not a chat model)"
+        },
+        {
+          "id": "beam",
+          "last_verified": "2026-12-20",
+          "deprecation": null,
+          "capabilities": null,
+          "status": "dead",
+          "consecutive_failures": 1,
+          "latency_ms": null,
+          "probe": "HTTP 402"
+        },
+        {
+          "id": "deepseek-v4.1-flash:1214",
+          "last_verified": "2026-12-20",
+          "deprecation": null,
+          "capabilities": null,
+          "status": "dead",
+          "consecutive_failures": 1,
+          "latency_ms": null,
+          "probe": "HTTP 402"
+        },
+        {
           "id": "deepseek-v4-pro:0813",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 1000000,
@@ -2008,18 +1892,8 @@
           "probe": "HTTP 402"
         },
         {
-          "id": "gpt-oss:20b",
-          "last_verified": "2026-12-19",
-          "deprecation": null,
-          "capabilities": null,
-          "status": "dead",
-          "consecutive_failures": 1,
-          "latency_ms": null,
-          "probe": "HTTP 402"
-        },
-        {
           "id": "mistral-large-4",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 1000000,
@@ -2034,42 +1908,18 @@
           "probe": "HTTP 402"
         },
         {
-          "id": "kimi-k2.7-code",
-          "last_verified": "2026-12-19",
+          "id": "glm-5.3",
+          "last_verified": "2026-12-20",
           "deprecation": null,
-          "capabilities": {
-            "context_window": 262144,
-            "max_output_tokens": null,
-            "knowledge_cutoff": null,
-            "open_weights": true,
-            "source": "aimodelwatch"
-          },
+          "capabilities": null,
           "status": "dead",
           "consecutive_failures": 1,
           "latency_ms": null,
           "probe": "HTTP 402"
         },
         {
-          "id": "clef:27b",
-          "last_verified": "2026-12-19",
-          "deprecation": null,
-          "capabilities": null,
-          "status": "not-chat",
-          "consecutive_failures": 0,
-          "probe": "HTTP 400 (not a chat model)"
-        },
-        {
-          "id": "clef-2:35b-a3b",
-          "last_verified": "2026-12-19",
-          "deprecation": null,
-          "capabilities": null,
-          "status": "not-chat",
-          "consecutive_failures": 0,
-          "probe": "HTTP 400 (not a chat model)"
-        },
-        {
-          "id": "kimi-k3.1-pro",
-          "last_verified": "2026-12-19",
+          "id": "kimi-k3",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 1048576,
@@ -2084,18 +1934,79 @@
           "probe": "HTTP 402"
         },
         {
-          "id": "mimo-v2.6-flash",
-          "last_verified": "2026-12-19",
+          "id": "muse-spark-open",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "dead",
           "consecutive_failures": 1,
           "latency_ms": null,
           "probe": "HTTP 402"
+        },
+        {
+          "id": "ergo",
+          "last_verified": "2026-12-20",
+          "deprecation": null,
+          "capabilities": null,
+          "status": "dead",
+          "consecutive_failures": 1,
+          "latency_ms": null,
+          "probe": "HTTP 402"
+        },
+        {
+          "id": "kimi-k2.6",
+          "last_verified": "2026-12-20",
+          "deprecation": null,
+          "capabilities": {
+            "context_window": 262144,
+            "max_output_tokens": null,
+            "knowledge_cutoff": null,
+            "open_weights": true,
+            "source": "aimodelwatch"
+          },
+          "status": "dead",
+          "consecutive_failures": 1,
+          "latency_ms": null,
+          "probe": "HTTP 402"
+        },
+        {
+          "id": "hy4",
+          "last_verified": "2026-12-20",
+          "deprecation": null,
+          "capabilities": null,
+          "status": "dead",
+          "consecutive_failures": 1,
+          "latency_ms": null,
+          "probe": "HTTP 402"
+        },
+        {
+          "id": "kimi-k3.1-pro",
+          "last_verified": "2026-12-20",
+          "deprecation": null,
+          "capabilities": {
+            "context_window": 1048576,
+            "max_output_tokens": null,
+            "knowledge_cutoff": null,
+            "open_weights": false,
+            "source": "aimodelwatch"
+          },
+          "status": "dead",
+          "consecutive_failures": 1,
+          "latency_ms": null,
+          "probe": "HTTP 402"
+        },
+        {
+          "id": "clef:27b",
+          "last_verified": "2026-12-20",
+          "deprecation": null,
+          "capabilities": null,
+          "status": "not-chat",
+          "consecutive_failures": 0,
+          "probe": "HTTP 400 (not a chat model)"
         },
         {
           "id": "minimax-m3",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "dead",
@@ -2104,8 +2015,58 @@
           "probe": "HTTP 402"
         },
         {
-          "id": "gemma4:31b",
-          "last_verified": "2026-12-19",
+          "id": "nemotron-3-ultra",
+          "last_verified": "2026-12-20",
+          "deprecation": null,
+          "capabilities": null,
+          "status": "dead",
+          "consecutive_failures": 1,
+          "latency_ms": null,
+          "probe": "HTTP 402"
+        },
+        {
+          "id": "inkling-2-small",
+          "last_verified": "2026-12-20",
+          "deprecation": null,
+          "capabilities": null,
+          "status": "dead",
+          "consecutive_failures": 1,
+          "latency_ms": null,
+          "probe": "HTTP 402"
+        },
+        {
+          "id": "deepseek-v4.1-flash",
+          "last_verified": "2026-12-20",
+          "deprecation": null,
+          "capabilities": null,
+          "status": "dead",
+          "consecutive_failures": 1,
+          "latency_ms": null,
+          "probe": "HTTP 402"
+        },
+        {
+          "id": "deepseek-v4.1-flash:1017",
+          "last_verified": "2026-12-20",
+          "deprecation": null,
+          "capabilities": null,
+          "status": "dead",
+          "consecutive_failures": 1,
+          "latency_ms": null,
+          "probe": "HTTP 402"
+        },
+        {
+          "id": "glm-5.3-flash",
+          "last_verified": "2026-12-20",
+          "deprecation": null,
+          "capabilities": null,
+          "status": "dead",
+          "consecutive_failures": 1,
+          "latency_ms": null,
+          "probe": "HTTP 402"
+        },
+        {
+          "id": "glm-5.4",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "dead",
@@ -2115,7 +2076,47 @@
         },
         {
           "id": "minimax-m3.1-flash",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
+          "deprecation": null,
+          "capabilities": null,
+          "status": "dead",
+          "consecutive_failures": 1,
+          "latency_ms": null,
+          "probe": "HTTP 402"
+        },
+        {
+          "id": "glm-5.2",
+          "last_verified": "2026-12-20",
+          "deprecation": null,
+          "capabilities": null,
+          "status": "dead",
+          "consecutive_failures": 1,
+          "latency_ms": null,
+          "probe": "HTTP 402"
+        },
+        {
+          "id": "gpt-oss:120b",
+          "last_verified": "2026-12-20",
+          "deprecation": null,
+          "capabilities": null,
+          "status": "dead",
+          "consecutive_failures": 1,
+          "latency_ms": null,
+          "probe": "HTTP 402"
+        },
+        {
+          "id": "mimo-v2.6-flash",
+          "last_verified": "2026-12-20",
+          "deprecation": null,
+          "capabilities": null,
+          "status": "dead",
+          "consecutive_failures": 1,
+          "latency_ms": null,
+          "probe": "HTTP 402"
+        },
+        {
+          "id": "gemma4:31b",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "dead",
@@ -2126,7 +2127,7 @@
       ],
       "quota": {
         "source": "none",
-        "checked_at": "2026-12-19T18:10:26Z",
+        "checked_at": "2026-12-20T18:12:59Z",
         "note": "no quota API; settings page only"
       }
     },
@@ -2136,7 +2137,7 @@
       "models": [
         {
           "id": "command-r7b-12-2024",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": {
             "status": "deprecated",
             "retires_on": "2025-09-15",
@@ -2161,13 +2162,13 @@
           },
           "status": "deprecated",
           "consecutive_failures": 0,
-          "latency_ms": 264,
+          "latency_ms": 239,
           "probe": "HTTP 200"
         }
       ],
       "quota": {
         "source": "none",
-        "checked_at": "2026-12-19T18:10:26Z",
+        "checked_at": "2026-12-20T18:12:59Z",
         "note": "no documented quota endpoint"
       }
     },
@@ -2177,7 +2178,7 @@
       "models": [
         {
           "id": "prime-intellect/intellect-4:free",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 1048576,
@@ -2202,7 +2203,7 @@
         },
         {
           "id": "scaledown/toolcall-fast:free",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 100000,
@@ -2226,17 +2227,17 @@
         },
         {
           "id": "~recursive/flint-latest:free",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "active",
           "consecutive_failures": 0,
-          "latency_ms": 552,
+          "latency_ms": 950,
           "probe": "HTTP 200"
         },
         {
           "id": "recursive/flint-v1.1:free",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 262144,
@@ -2256,12 +2257,12 @@
           },
           "status": "active",
           "consecutive_failures": 0,
-          "latency_ms": 800,
+          "latency_ms": 1605,
           "probe": "HTTP 200"
         },
         {
           "id": "scaledown/toolcall:free",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 1000000,
@@ -2285,7 +2286,7 @@
         },
         {
           "id": "liquid/lfm-3-1.7b:free",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 262144,
@@ -2310,7 +2311,7 @@
         },
         {
           "id": "nvidia/nemotron-3.5-super-vl:free",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 1000000,
@@ -2337,7 +2338,7 @@
         },
         {
           "id": "~z-ai/glm-latest:free",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 1048576,
@@ -2357,13 +2358,14 @@
             "open_weights": false,
             "source": "models.dev"
           },
-          "status": "rate-limited",
+          "status": "active",
           "consecutive_failures": 0,
-          "probe": "HTTP 429"
+          "latency_ms": 1106,
+          "probe": "HTTP 200"
         },
         {
           "id": "z-ai/glm-5.3:free",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 1048576,
@@ -2381,13 +2383,14 @@
             "open_weights": true,
             "source": "models.dev"
           },
-          "status": "rate-limited",
+          "status": "active",
           "consecutive_failures": 0,
-          "probe": "HTTP 429"
+          "latency_ms": 2744,
+          "probe": "HTTP 200"
         },
         {
           "id": "nvidia/nemotron-3.5-lightning:free",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 1000000,
@@ -2412,7 +2415,7 @@
         },
         {
           "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 1000000,
@@ -2437,7 +2440,7 @@
         },
         {
           "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 256000,
@@ -2465,7 +2468,7 @@
         },
         {
           "id": "google/gemma-4-26b-a4b-it:free",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 262144,
@@ -2485,13 +2488,14 @@
             "open_weights": true,
             "source": "models.dev"
           },
-          "status": "rate-limited",
+          "status": "active",
           "consecutive_failures": 0,
-          "probe": "HTTP 429"
+          "latency_ms": 453,
+          "probe": "HTTP 200"
         },
         {
           "id": "google/gemma-4-31b-it:free",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": {
             "context_window": 262144,
@@ -2518,7 +2522,7 @@
       ],
       "quota": {
         "source": "key-endpoint",
-        "checked_at": "2026-12-19T18:10:26Z",
+        "checked_at": "2026-12-20T18:12:59Z",
         "limit": 100,
         "limit_remaining": 100,
         "usage_daily": 0,
@@ -2526,12 +2530,12 @@
       }
     },
     "llm7": {
-      "catalog_count": 89,
+      "catalog_count": 91,
       "catalog_error": null,
       "models": [
         {
           "id": "DeepSeek-V4-Flash-0731",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": {
             "status": "retired",
             "retires_on": "2026-09-10",
@@ -2558,7 +2562,7 @@
         },
         {
           "id": "GLM-5.3-Flash",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "not-chat",
@@ -2567,7 +2571,7 @@
         },
         {
           "id": "codestral-latest",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "not-chat",
@@ -2576,17 +2580,17 @@
         },
         {
           "id": "gemma4:31b",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "active",
           "consecutive_failures": 0,
-          "latency_ms": 908,
+          "latency_ms": 13516,
           "probe": "HTTP 200"
         },
         {
           "id": "glm-5.2",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "dead",
@@ -2596,17 +2600,17 @@
         },
         {
           "id": "gpt-oss:20b",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "active",
           "consecutive_failures": 0,
-          "latency_ms": 760,
+          "latency_ms": 938,
           "probe": "HTTP 200"
         },
         {
           "id": "minimax-m2.7",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "not-chat",
@@ -2615,7 +2619,7 @@
         },
         {
           "id": "minimax-m3",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "dead",
@@ -2625,17 +2629,17 @@
         },
         {
           "id": "mistral-Nemo-Instruct-2407",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "active",
           "consecutive_failures": 0,
-          "latency_ms": 554,
+          "latency_ms": 262,
           "probe": "HTTP 200"
         },
         {
           "id": "nemotron-3-nano:30b",
-          "last_verified": "2026-12-19",
+          "last_verified": "2026-12-20",
           "deprecation": null,
           "capabilities": null,
           "status": "not-chat",
@@ -2645,7 +2649,7 @@
       ],
       "quota": {
         "source": "none",
-        "checked_at": "2026-12-19T18:10:26Z",
+        "checked_at": "2026-12-20T18:12:59Z",
         "note": "no quota endpoint; /v1/models shows tiers only (verified 2026-10-09)"
       }
     }
